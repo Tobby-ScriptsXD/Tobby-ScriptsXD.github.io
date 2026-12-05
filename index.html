@@ -3,118 +3,127 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Tobby Scripts</title>
-<meta name="description" content="Hub de scripts de Roblox por Tobby Scripts." />
-<meta name="theme-color" content="#161114" id="metaThemeColor" />
+<title>Tobby Scripts · Edición Navidad</title>
+<meta name="description" content="Hub navideño de scripts de Roblox por Tobby Scripts." />
+<meta name="theme-color" content="#0B1511" id="metaThemeColor" />
 <link rel="icon" type="image/jpeg" href="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" />
 <link rel="apple-touch-icon" href="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..600,0..1,0&family=Roboto+Mono:wght@400;500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..600,0..1,0&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
 :root {
-  --md-ease: cubic-bezier(.2, 0, 0, 1);
+  --md-ease: cubic-bezier(.22, 1, .36, 1);
   --md-ease-decel: cubic-bezier(0, 0, 0, 1);
   --md-ease-accel: cubic-bezier(.3, 0, 1, 1);
-  --md-font: 'Roboto', system-ui, -apple-system, sans-serif;
-  --md-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  --top-h: 64px;
+  --md-display: 'Bricolage Grotesque', 'Onest', system-ui, -apple-system, sans-serif;
+  --md-font: 'Onest', system-ui, -apple-system, sans-serif;
+  --md-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --top-h: 72px;
   --bottom-h: 80px;
-  --rail-w: 80px;
-  --drawer-w: 280px;
+  --rail-w: 82px;
+  --drawer-w: 284px;
 }
 
 :root,
 html[data-theme="dark"] {
   color-scheme: dark;
-  --md-primary: #F5B2CC;
-  --md-on-primary: #4F1834;
-  --md-primary-container: #6D2F4C;
-  --md-on-primary-container: #FFD8E6;
-  --md-secondary: #EBC735;
-  --md-on-secondary: #3D2F00;
-  --md-secondary-container: #574400;
-  --md-on-secondary-container: #FFE380;
-  --md-tertiary: #FFB3B0;
-  --md-on-tertiary: #5D1418;
-  --md-tertiary-container: #85292B;
-  --md-on-tertiary-container: #FFDAD8;
-  --md-success: #82C7B0;
-  --md-on-success: #0C382B;
-  --md-success-container: #1F4E3F;
-  --md-on-success-container: #BEEEDC;
+  --md-primary: #F26B78;
+  --md-on-primary: #3A070D;
+  --md-primary-container: #6E1924;
+  --md-on-primary-container: #FFE4E6;
+  --md-secondary: #F2C14E;
+  --md-on-secondary: #2B1E00;
+  --md-secondary-container: #4E3907;
+  --md-on-secondary-container: #FFF0BE;
+  --md-tertiary: #6CD4A7;
+  --md-on-tertiary: #042C1C;
+  --md-tertiary-container: #154A36;
+  --md-on-tertiary-container: #C9F6E1;
+  --md-success: #6CD4A7;
+  --md-on-success: #042C1C;
+  --md-success-container: #154A36;
+  --md-on-success-container: #C9F6E1;
   --md-error: #FFB4AB;
   --md-on-error: #690005;
-  --md-error-container: #93000A;
+  --md-error-container: #7C151D;
   --md-on-error-container: #FFDAD6;
-  --md-surface: #161114;
-  --md-surface-lowest: #100C0E;
-  --md-surface-low: #1E181B;
-  --md-surface-container: #231C20;
-  --md-surface-high: #2E262A;
-  --md-surface-highest: #393035;
-  --md-on-surface: #EDE0E4;
-  --md-on-surface-variant: #D4C2C8;
-  --md-outline: #9D8C92;
-  --md-outline-variant: #4F4247;
-  --md-inverse-surface: #EDE0E4;
-  --md-inverse-on-surface: #342C30;
-  --md-inverse-primary: #723350;
-  --md-scrim: rgba(0, 0, 0, .56);
-  --md-elev-1: 0 1px 2px rgba(0, 0, 0, .35), 0 1px 3px 1px rgba(0, 0, 0, .2);
-  --md-elev-2: 0 2px 6px 2px rgba(0, 0, 0, .25), 0 1px 2px rgba(0, 0, 0, .38);
-  --md-elev-3: 0 4px 12px 3px rgba(0, 0, 0, .3), 0 1px 4px rgba(0, 0, 0, .4);
-  --tok-k: #F5B2CC;
-  --tok-s: #EBC735;
-  --tok-c: #9D8C92;
-  --tok-n: #82C7B0;
-  --tok-f: #FFB3B0;
+  --md-crimson: #C92737;
+  --md-on-crimson: #FFFFFF;
+  --md-surface: #0B1511;
+  --md-surface-lowest: #070E0B;
+  --md-surface-low: #101E18;
+  --md-surface-container: #162820;
+  --md-surface-high: #1E352B;
+  --md-surface-highest: #284538;
+  --md-on-surface: #F4EFE6;
+  --md-on-surface-variant: #C2D1C8;
+  --md-outline: #779284;
+  --md-outline-variant: #274035;
+  --md-inverse-surface: #F4EFE6;
+  --md-inverse-on-surface: #13221B;
+  --md-inverse-primary: #A81E2C;
+  --md-scrim: rgba(4, 10, 7, .64);
+  --md-elev-1: 0 2px 6px rgba(2, 8, 5, .4), 0 1px 2px rgba(2, 8, 5, .28);
+  --md-elev-2: 0 6px 18px rgba(2, 8, 5, .44), 0 2px 6px rgba(2, 8, 5, .3);
+  --md-elev-3: 0 12px 30px rgba(2, 8, 5, .52), 0 4px 10px rgba(2, 8, 5, .35);
+  --tok-k: #F26B78;
+  --tok-s: #F2C14E;
+  --tok-c: #8CA698;
+  --tok-n: #6CD4A7;
+  --tok-f: #FFB3A7;
+  --snow-rgb: 245, 250, 247;
+  --card-border-hover: rgba(242, 193, 78, .44);
 }
 
 html[data-theme="light"] {
   color-scheme: light;
-  --md-primary: #723350;
+  --md-primary: #A81E2C;
   --md-on-primary: #FFFFFF;
-  --md-primary-container: #FFD8E6;
-  --md-on-primary-container: #330D20;
-  --md-secondary: #775A00;
+  --md-primary-container: #FAD9DC;
+  --md-on-primary-container: #4A0910;
+  --md-secondary: #734E00;
   --md-on-secondary: #FFFFFF;
-  --md-secondary-container: #FCE078;
-  --md-on-secondary-container: #251A00;
-  --md-tertiary: #A93637;
+  --md-secondary-container: #FCE4A6;
+  --md-on-secondary-container: #2F1F00;
+  --md-tertiary: #195D42;
   --md-on-tertiary: #FFFFFF;
-  --md-tertiary-container: #FFDAD8;
-  --md-on-tertiary-container: #410006;
-  --md-success: #2B6B56;
+  --md-tertiary-container: #CBECE0;
+  --md-on-tertiary-container: #062A1C;
+  --md-success: #195D42;
   --md-on-success: #FFFFFF;
-  --md-success-container: #BEEEDC;
-  --md-on-success-container: #07261C;
-  --md-error: #BA1A1A;
+  --md-success-container: #CBECE0;
+  --md-on-success-container: #062A1C;
+  --md-error: #B31922;
   --md-on-error: #FFFFFF;
   --md-error-container: #FFDAD6;
   --md-on-error-container: #410002;
-  --md-surface: #FFF8F8;
+  --md-crimson: #A81E2C;
+  --md-on-crimson: #FFFFFF;
+  --md-surface: #FAF6EE;
   --md-surface-lowest: #FFFFFF;
-  --md-surface-low: #FAF0F3;
-  --md-surface-container: #F4EAEE;
-  --md-surface-high: #EEE4E8;
-  --md-surface-highest: #E8DEE2;
-  --md-on-surface: #201A1D;
-  --md-on-surface-variant: #504348;
-  --md-outline: #827378;
-  --md-outline-variant: #D4C2C8;
-  --md-inverse-surface: #352E31;
-  --md-inverse-on-surface: #FAEEF1;
-  --md-inverse-primary: #F5B2CC;
-  --md-scrim: rgba(32, 26, 29, .42);
-  --md-elev-1: 0 1px 2px rgba(32, 26, 29, .14), 0 1px 3px 1px rgba(32, 26, 29, .08);
-  --md-elev-2: 0 2px 6px 2px rgba(32, 26, 29, .12), 0 1px 2px rgba(32, 26, 29, .16);
-  --md-elev-3: 0 4px 12px 3px rgba(32, 26, 29, .14), 0 1px 4px rgba(32, 26, 29, .18);
-  --tok-k: #723350;
-  --tok-s: #775A00;
-  --tok-c: #827378;
-  --tok-n: #2B6B56;
-  --tok-f: #A93637;
+  --md-surface-low: #F3ECE0;
+  --md-surface-container: #ECE4D5;
+  --md-surface-high: #E3D9C6;
+  --md-surface-highest: #D9CEB8;
+  --md-on-surface: #16241D;
+  --md-on-surface-variant: #41554A;
+  --md-outline: #6B7E74;
+  --md-outline-variant: #CEC4B2;
+  --md-inverse-surface: #162820;
+  --md-inverse-on-surface: #F7F2E9;
+  --md-inverse-primary: #F2C14E;
+  --md-scrim: rgba(13, 25, 19, .48);
+  --md-elev-1: 0 2px 6px rgba(18, 33, 25, .1), 0 1px 2px rgba(18, 33, 25, .07);
+  --md-elev-2: 0 6px 16px rgba(18, 33, 25, .12), 0 2px 5px rgba(18, 33, 25, .09);
+  --md-elev-3: 0 12px 28px rgba(18, 33, 25, .16), 0 4px 10px rgba(18, 33, 25, .1);
+  --tok-k: #A81E2C;
+  --tok-s: #8C6100;
+  --tok-c: #5B6E64;
+  --tok-n: #195D42;
+  --tok-f: #9E3024;
+  --snow-rgb: 145, 178, 165;
+  --card-border-hover: rgba(168, 30, 44, .35);
 }
 
 * { box-sizing: border-box; }
@@ -131,6 +140,7 @@ body {
   font-family: var(--md-font);
   background: var(--md-surface);
   color: var(--md-on-surface);
+  caret-color: var(--md-secondary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -138,14 +148,26 @@ body {
 }
 img { max-width: 100%; }
 button { font: inherit; color: inherit; }
-a { color: inherit; }
+a { color: inherit; text-underline-offset: 3px; }
 ::selection { background: var(--md-primary-container); color: var(--md-on-primary-container); }
-::-webkit-scrollbar { width: 8px; height: 8px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: var(--md-outline-variant); border-radius: 9999px; }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: var(--md-surface); }
+::-webkit-scrollbar-thumb { background: var(--md-outline-variant); border-radius: 9999px; border: 2px solid var(--md-surface); }
 ::-webkit-scrollbar-thumb:hover { background: var(--md-outline); }
-:focus-visible { outline: 2px solid var(--md-primary); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--md-secondary); outline-offset: 2px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+#snowCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 36;
+  opacity: .85;
+  transition: opacity .3s var(--md-ease);
+}
+html[data-snow="off"] #snowCanvas { opacity: 0; }
 
 .ms {
   font-family: 'Material Symbols Rounded';
@@ -168,9 +190,7 @@ a { color: inherit; }
   user-select: none;
   flex-shrink: 0;
 }
-.ms.fill {
-  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
-}
+.ms.fill { font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24; }
 .ms.sm { font-size: 18px; }
 .ms.lg { font-size: 26px; }
 
@@ -183,9 +203,7 @@ a { color: inherit; }
   pointer-events: none;
   animation: m3Ripple .38s var(--md-ease) forwards;
 }
-@keyframes m3Ripple {
-  to { transform: scale(1); opacity: 0; }
-}
+@keyframes m3Ripple { to { transform: scale(1); opacity: 0; } }
 
 .m3-btn {
   position: relative;
@@ -198,26 +216,27 @@ a { color: inherit; }
   padding: 0 20px;
   border: 1px solid transparent;
   border-radius: 9999px;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 14px;
-  letter-spacing: .01em;
+  letter-spacing: .005em;
   text-decoration: none;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color .18s var(--md-ease), box-shadow .18s var(--md-ease), border-color .18s var(--md-ease), opacity .18s var(--md-ease);
+  transition: background-color .18s var(--md-ease), box-shadow .18s var(--md-ease), border-color .18s var(--md-ease), transform .16s var(--md-ease), opacity .18s var(--md-ease);
   -webkit-tap-highlight-color: transparent;
 }
+.m3-btn:active { transform: scale(.985); }
 .m3-btn .ms { font-size: 18px; }
 .m3-btn svg { width: 18px; height: 18px; flex-shrink: 0; }
-.m3-btn-sm { height: 36px; padding: 0 16px; font-size: 13px; }
+.m3-btn-sm { height: 36px; padding: 0 15px; font-size: 13px; }
 .m3-btn-lg { height: 48px; padding: 0 24px; font-size: 15px; }
 .m3-btn-block { width: 100%; }
 
 .m3-btn-filled {
-  background: var(--md-primary);
-  color: var(--md-on-primary);
+  background: var(--md-crimson);
+  color: var(--md-on-crimson);
 }
-.m3-btn-filled:hover { box-shadow: var(--md-elev-1); filter: brightness(1.06); }
+.m3-btn-filled:hover { box-shadow: var(--md-elev-1); filter: brightness(1.08); }
 .m3-btn-secondary {
   background: var(--md-secondary);
   color: var(--md-on-secondary);
@@ -228,26 +247,31 @@ a { color: inherit; }
   background: var(--md-primary-container);
   color: var(--md-on-primary-container);
 }
-.m3-btn-tonal:hover { box-shadow: var(--md-elev-1); filter: brightness(1.06); }
+.m3-btn-tonal:hover { box-shadow: var(--md-elev-1); filter: brightness(1.07); }
+.m3-btn-pine {
+  background: var(--md-tertiary-container);
+  color: var(--md-on-tertiary-container);
+}
+.m3-btn-pine:hover { box-shadow: var(--md-elev-1); filter: brightness(1.07); }
 .m3-btn-outlined {
   background: transparent;
-  color: var(--md-primary);
+  color: var(--md-on-surface);
   border-color: var(--md-outline);
 }
-.m3-btn-outlined:hover { background: color-mix(in srgb, var(--md-primary) 8%, transparent); }
+.m3-btn-outlined:hover { background: color-mix(in srgb, var(--md-on-surface) 8%, transparent); border-color: var(--md-secondary); }
 .m3-btn-text {
   background: transparent;
   color: var(--md-primary);
   padding: 0 12px;
 }
-.m3-btn-text:hover { background: color-mix(in srgb, var(--md-primary) 8%, transparent); }
+.m3-btn-text:hover { background: color-mix(in srgb, var(--md-primary) 10%, transparent); }
 .m3-btn-discord {
   background: #5865F2;
   color: #FFFFFF;
 }
 .m3-btn-discord:hover { filter: brightness(1.07); box-shadow: var(--md-elev-1); }
 .m3-btn-yt {
-  background: #D41F1F;
+  background: #C91D26;
   color: #FFFFFF;
 }
 .m3-btn-yt:hover { filter: brightness(1.07); box-shadow: var(--md-elev-1); }
@@ -275,16 +299,18 @@ a { color: inherit; }
   -webkit-tap-highlight-color: transparent;
 }
 .m3-icon-btn:hover {
-  background: color-mix(in srgb, var(--md-on-surface) 8%, transparent);
+  background: color-mix(in srgb, var(--md-on-surface) 9%, transparent);
   color: var(--md-on-surface);
+}
+.m3-icon-btn.is-active {
+  color: var(--md-secondary);
+  background: color-mix(in srgb, var(--md-secondary) 14%, transparent);
 }
 .m3-icon-btn.tonal {
   background: var(--md-surface-high);
   color: var(--md-on-surface);
 }
-.m3-icon-btn.tonal:hover {
-  background: var(--md-surface-highest);
-}
+.m3-icon-btn.tonal:hover { background: var(--md-surface-highest); }
 
 .topbar {
   position: fixed;
@@ -296,7 +322,7 @@ a { color: inherit; }
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 0 12px;
+  padding: 10px 12px 0;
   background: var(--md-surface);
   transition: background-color .2s var(--md-ease), box-shadow .2s var(--md-ease);
 }
@@ -304,9 +330,26 @@ a { color: inherit; }
   background: var(--md-surface-container);
   box-shadow: var(--md-elev-1);
 }
+.xmas-strand {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  overflow: hidden;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-start;
+}
+.xmas-strand svg {
+  width: 100%;
+  height: 14px;
+  display: block;
+}
+
 .top-search {
   flex: 1;
-  max-width: 680px;
+  max-width: 700px;
   margin: 0 auto;
   position: relative;
   min-width: 0;
@@ -314,25 +357,25 @@ a { color: inherit; }
 .search-bar {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   height: 48px;
   padding: 0 6px;
   border-radius: 28px;
   background: var(--md-surface-high);
-  border: 1px solid transparent;
+  border: 1px solid var(--md-outline-variant);
   transition: background-color .18s var(--md-ease), border-color .18s var(--md-ease), box-shadow .18s var(--md-ease);
 }
 .search-bar:focus-within {
   background: var(--md-surface-highest);
-  border-color: var(--md-outline-variant);
+  border-color: var(--md-secondary);
   box-shadow: var(--md-elev-1);
 }
 .search-bar .search-lead {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 38px;
+  height: 38px;
   color: var(--md-on-surface-variant);
   flex-shrink: 0;
 }
@@ -345,14 +388,14 @@ a { color: inherit; }
   outline: none;
   color: var(--md-on-surface);
   font: inherit;
-  font-size: 15px;
+  font-size: 14.5px;
 }
-.search-bar input::placeholder { color: var(--md-on-surface-variant); opacity: .85; }
+.search-bar input::placeholder { color: var(--md-on-surface-variant); opacity: .9; }
 .search-bar input::-webkit-search-cancel-button { display: none; }
 .search-clear {
   display: none;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 9999px;
   border: 0;
   background: transparent;
@@ -367,7 +410,7 @@ a { color: inherit; }
   width: 36px;
   height: 36px;
   border-radius: 9999px;
-  border: 0;
+  border: 2px solid var(--md-secondary);
   padding: 0;
   overflow: hidden;
   background: var(--md-surface-container);
@@ -397,7 +440,7 @@ a { color: inherit; }
 .search-drop.open { opacity: 1; transform: none; pointer-events: auto; }
 .sd-label {
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: .04em;
   color: var(--md-on-surface-variant);
   padding: 8px 12px 6px;
@@ -415,9 +458,7 @@ a { color: inherit; }
   text-align: left;
   transition: background-color .15s var(--md-ease);
 }
-.sd-item:hover, .sd-item.kb {
-  background: color-mix(in srgb, var(--md-on-surface) 8%, transparent);
-}
+.sd-item:hover, .sd-item.kb { background: color-mix(in srgb, var(--md-on-surface) 8%, transparent); }
 .sd-item img, .sd-item .sd-ico {
   width: 40px;
   height: 40px;
@@ -430,7 +471,7 @@ a { color: inherit; }
   justify-content: center;
   color: var(--md-primary);
 }
-.sd-item .t { font-weight: 500; font-size: 14px; color: var(--md-on-surface); }
+.sd-item .t { font-weight: 600; font-size: 14px; color: var(--md-on-surface); }
 .sd-item .s { font-size: 12px; color: var(--md-on-surface-variant); }
 .sd-item mark { background: none; color: var(--md-secondary); font-weight: 700; }
 .sd-item .go { margin-left: auto; color: var(--md-on-surface-variant); opacity: 0; transition: opacity .15s; }
@@ -440,7 +481,7 @@ a { color: inherit; }
   margin-top: 4px;
   justify-content: center;
   color: var(--md-primary);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 13px;
   border-top: 1px solid var(--md-outline-variant);
   border-radius: 0 0 14px 14px;
@@ -467,39 +508,69 @@ a { color: inherit; }
   display: flex;
   flex-direction: column;
   background: var(--md-surface-low);
-  border-radius: 0 16px 16px 0;
+  border-radius: 0 20px 20px 0;
   box-shadow: var(--md-elev-3);
   transform: translateX(-104%);
   transition: transform .3s var(--md-ease);
 }
 .drawer.open { transform: none; }
 .drawer-head {
+  position: relative;
+  overflow: hidden;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 16px 12px 12px 20px;
-  min-height: 72px;
+  padding: 20px 14px 18px 20px;
+  min-height: 92px;
+  background: #10241C;
+  border-bottom: 1px solid var(--md-outline-variant);
 }
-.drawer-head img {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
+.drawer-head-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  opacity: .88;
+  pointer-events: none;
+}
+.drawer-head::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, rgba(7, 20, 14, .82) 0%, rgba(12, 30, 21, .56) 58%, rgba(65, 14, 22, .32) 100%);
+  pointer-events: none;
+}
+.drawer-head > *:not(.drawer-head-bg) { position: relative; z-index: 2; }
+.drawer-head .drawer-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid #F2C14E;
+  flex-shrink: 0;
 }
 .drawer-head .t {
-  font-weight: 700;
-  font-size: 16px;
-  letter-spacing: -.01em;
-  color: var(--md-on-surface);
+  font-family: var(--md-display);
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -.015em;
+  color: #FAF6EE;
 }
 .drawer-head .s {
   font-size: 12px;
-  color: var(--md-on-surface-variant);
+  color: #D7E5DD;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
 }
+.drawer-head .s .ms { font-size: 14px; color: #F2C14E; }
+.drawer-head .m3-icon-btn { color: #FAF6EE; }
 .drawer-nav {
   flex: 1;
   overflow-y: auto;
-  padding: 4px 12px 16px;
+  padding: 10px 12px 16px;
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -507,12 +578,13 @@ a { color: inherit; }
 .drawer-divider {
   height: 1px;
   background: var(--md-outline-variant);
-  margin: 8px 16px;
+  margin: 8px 14px;
 }
 .drawer-label {
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: .04em;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
   color: var(--md-on-surface-variant);
   padding: 8px 16px 6px;
 }
@@ -522,7 +594,7 @@ a { color: inherit; }
   display: flex;
   align-items: center;
   gap: 12px;
-  height: 52px;
+  height: 48px;
   padding: 0 16px;
   border-radius: 28px;
   color: var(--md-on-surface-variant);
@@ -546,9 +618,7 @@ a { color: inherit; }
   color: var(--md-on-primary-container);
   font-weight: 700;
 }
-.nav-item.active .ms {
-  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
-}
+.nav-item.active .ms { font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24; }
 .nav-item .nav-ico {
   width: 24px;
   height: 24px;
@@ -561,9 +631,15 @@ a { color: inherit; }
 .nav-item .badge {
   margin-left: auto;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--md-on-surface) 10%, transparent);
   color: inherit;
-  opacity: .85;
+}
+.nav-item.active .badge {
+  background: color-mix(in srgb, var(--md-on-primary-container) 16%, transparent);
 }
 .drawer-foot {
   padding: 12px;
@@ -585,7 +661,7 @@ a { color: inherit; }
   border-right: 1px solid var(--md-outline-variant);
   flex-direction: column;
   align-items: center;
-  padding: 12px 0 16px;
+  padding: 14px 0 16px;
   gap: 12px;
 }
 .rail-items {
@@ -622,17 +698,10 @@ a { color: inherit; }
   transition: background-color .2s var(--md-ease), color .2s var(--md-ease);
 }
 .rail-pill svg { width: 20px; height: 20px; display: block; }
-.rail-btn:hover .rail-pill {
-  background: color-mix(in srgb, var(--md-on-surface) 8%, transparent);
-}
+.rail-btn:hover .rail-pill { background: color-mix(in srgb, var(--md-on-surface) 8%, transparent); }
 .rail-btn.active { color: var(--md-on-surface); font-weight: 700; }
-.rail-btn.active .rail-pill {
-  background: var(--md-primary-container);
-  color: var(--md-on-primary-container);
-}
-.rail-btn.active .ms {
-  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
-}
+.rail-btn.active .rail-pill { background: var(--md-primary-container); color: var(--md-on-primary-container); }
+.rail-btn.active .ms { font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24; }
 
 .bottom-nav {
   position: fixed;
@@ -676,28 +745,27 @@ a { color: inherit; }
 }
 .tab-ind svg { width: 20px; height: 20px; display: block; }
 .tab.active { color: var(--md-on-surface); font-weight: 700; }
-.tab.active .tab-ind {
-  background: var(--md-primary-container);
-  color: var(--md-on-primary-container);
-}
-.tab.active .ms {
-  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
-}
+.tab.active .tab-ind { background: var(--md-primary-container); color: var(--md-on-primary-container); }
+.tab.active .ms { font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24; }
 
 .main {
+  position: relative;
+  z-index: 2;
   max-width: 1280px;
   margin: 0 auto;
-  padding: 16px 16px 40px;
+  padding: 16px 16px 44px;
 }
 .view { display: none; }
 .view.active { display: block; animation: viewIn .28s var(--md-ease) both; }
 @keyframes viewIn { from { opacity: 0; transform: translateY(6px); } }
 
 .h-display {
+  font-family: var(--md-display);
   font-weight: 700;
-  letter-spacing: -.02em;
-  line-height: 1.15;
+  letter-spacing: -.025em;
+  line-height: 1.12;
   margin: 0;
+  text-wrap: balance;
 }
 .page-head {
   display: flex;
@@ -705,42 +773,52 @@ a { color: inherit; }
   align-items: flex-end;
   justify-content: space-between;
   gap: 14px;
-  margin: 4px 0 20px;
+  margin: 6px 0 22px;
 }
-.page-head h1 { font-size: clamp(26px, 4vw, 34px); }
-.page-head p { margin: 6px 0 0; color: var(--md-on-surface-variant); font-size: 14px; line-height: 1.45; }
+.page-head h1 { font-size: clamp(26px, 4vw, 36px); }
+.page-head p { margin: 6px 0 0; color: var(--md-on-surface-variant); font-size: 14.5px; line-height: 1.5; max-width: 65ch; }
 .muted { color: var(--md-on-surface-variant); }
 
-.sec { margin: 0 0 28px; }
+.sec { margin: 0 0 32px; }
 .sec-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 .sec-title {
   display: flex;
   align-items: center;
   gap: 8px;
+  font-family: var(--md-display);
   font-weight: 700;
-  font-size: 20px;
-  letter-spacing: -.01em;
+  font-size: 21px;
+  letter-spacing: -.015em;
   margin: 0;
 }
+.sec-title .sec-ic {
+  color: var(--md-secondary);
+  font-size: 21px;
+}
 .sec-title .count {
-  font-size: 13px;
-  font-weight: 500;
+  font-family: var(--md-font);
+  font-size: 12.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 9px;
+  border-radius: 9999px;
+  background: var(--md-surface-high);
   color: var(--md-on-surface-variant);
 }
 
 .row-wrap { position: relative; --thumb-h: 96px; margin: 0 -16px; }
 .row-scroll {
   display: flex;
-  gap: 12px;
+  gap: 14px;
   overflow-x: auto;
   overscroll-behavior-x: contain;
-  padding: 4px 16px 10px;
+  padding: 4px 16px 12px;
   scroll-padding: 0 16px;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
@@ -755,7 +833,7 @@ a { color: inherit; }
   width: 40px;
   height: 40px;
   border-radius: 9999px;
-  border: 0;
+  border: 1px solid var(--md-outline-variant);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -765,8 +843,9 @@ a { color: inherit; }
   box-shadow: var(--md-elev-2);
   opacity: 0;
   pointer-events: none;
-  transition: opacity .2s var(--md-ease);
+  transition: opacity .2s var(--md-ease), border-color .18s var(--md-ease);
 }
+.row-arrow:hover { border-color: var(--md-secondary); }
 .row-arrow.prev { left: 8px; }
 .row-arrow.next { right: 8px; }
 .row-wrap:hover .row-arrow:not(:disabled) { opacity: 1; pointer-events: auto; }
@@ -776,62 +855,121 @@ a { color: inherit; }
 .game-card {
   position: relative;
   overflow: hidden;
-  width: 172px;
+  width: 186px;
   display: flex;
   flex-direction: column;
-  text-align: left;
-  border: 0;
-  padding: 0;
-  border-radius: 16px;
+  border-radius: 18px;
   background: var(--md-surface-low);
-  cursor: pointer;
-  text-decoration: none;
+  border: 1px solid var(--md-outline-variant);
   color: inherit;
-  transition: background-color .18s var(--md-ease), box-shadow .18s var(--md-ease);
-  -webkit-tap-highlight-color: transparent;
+  transition: background-color .18s var(--md-ease), box-shadow .18s var(--md-ease), border-color .18s var(--md-ease), transform .18s var(--md-ease);
 }
 .game-card:hover {
   background: var(--md-surface-container);
-  box-shadow: var(--md-elev-1);
+  border-color: var(--card-border-hover);
+  box-shadow: var(--md-elev-2);
+  transform: translateY(-2px);
 }
-.game-card:active { background: var(--md-surface-high); }
+.card-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
 .thumb-wrap {
   position: relative;
   aspect-ratio: 16 / 9;
   width: 100%;
-  border-radius: 16px;
+  border-radius: 17px 17px 10px 10px;
   overflow: hidden;
   background: var(--md-surface-high);
-  animation: skeleton 1.3s var(--md-ease) infinite alternate;
 }
-.thumb-wrap.loaded, .thumb-wrap.no-img { animation: none; }
-@keyframes skeleton { to { background-color: var(--md-surface-highest); } }
 .thumb-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
-  opacity: 0;
-  transition: opacity .35s var(--md-ease);
+  transition: transform .35s var(--md-ease);
 }
-.thumb-wrap.loaded img { opacity: 1; }
+.game-card:hover .thumb-wrap img { transform: scale(1.03); }
+.thumb-custom {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 16px 14px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 2px;
+  color: #FFFFFF;
+  background: var(--ct-bg, #123A2B);
+  overflow: hidden;
+}
+.thumb-custom::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: var(--ct-bar, #F2C14E);
+}
+.thumb-custom-ic {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 30px;
+  opacity: .28;
+  color: var(--ct-accent, #FFF0BE);
+}
+.thumb-custom-t {
+  position: relative;
+  z-index: 1;
+  font-family: var(--md-display);
+  font-weight: 800;
+  font-size: clamp(16px, 2vw, 22px);
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  color: #FFFFFF;
+}
+.thumb-custom-s {
+  position: relative;
+  z-index: 1;
+  font-family: var(--md-font);
+  font-weight: 500;
+  font-size: 11.5px;
+  color: var(--ct-accent, #FFF0BE);
+}
+.detail-media .thumb-custom { padding: 28px 28px 34px; gap: 6px; }
+.detail-media .thumb-custom-ic { top: 22px; right: 26px; font-size: 56px; }
+.detail-media .thumb-custom-t { font-size: clamp(28px, 4vw, 44px); }
+.detail-media .thumb-custom-s { font-size: 16px; }
 .thumb-tag {
   position: absolute;
   z-index: 3;
   left: 8px;
   top: 8px;
   height: 24px;
-  padding: 0 8px;
-  border-radius: 8px;
+  padding: 0 9px;
+  border-radius: 9999px;
   display: inline-flex;
   align-items: center;
   gap: 4px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: .02em;
-  color: var(--md-on-secondary);
-  background: var(--md-secondary);
+  color: #FFFFFF;
+  background: #B82030;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .35);
 }
+.thumb-tag .ms { font-size: 13px; color: #FCE18A; }
 .thumb-fallback {
   width: 100%;
   height: 100%;
@@ -843,20 +981,21 @@ a { color: inherit; }
 }
 .thumb-fallback .ms { font-size: 32px; }
 .thumb-fallback.tone-universal { background: var(--md-success-container); color: var(--md-on-success-container); }
-.thumb-fallback.tone-combat { background: var(--md-tertiary-container); color: var(--md-on-tertiary-container); }
-.thumb-fallback.tone-shooter { background: var(--md-success-container); color: var(--md-on-success-container); }
+.thumb-fallback.tone-combat { background: var(--md-primary-container); color: var(--md-on-primary-container); }
+.thumb-fallback.tone-shooter { background: var(--md-tertiary-container); color: var(--md-on-tertiary-container); }
 .thumb-fallback.tone-move { background: var(--md-secondary-container); color: var(--md-on-secondary-container); }
 .thumb-fallback.tone-anime { background: var(--md-primary-container); color: var(--md-on-primary-container); }
 .card-body {
-  padding: 10px 12px 12px;
+  padding: 10px 12px 6px;
   display: flex;
   flex-direction: column;
   gap: 4px;
+  flex: 1;
 }
 .card-title {
   margin: 0;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.3;
   color: var(--md-on-surface);
   display: -webkit-box;
@@ -872,22 +1011,65 @@ a { color: inherit; }
   color: var(--md-on-surface-variant);
   font-weight: 400;
 }
+.card-foot {
+  padding: 6px 10px 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.card-qcopy {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--md-outline-variant);
+  background: var(--md-surface-container);
+  color: var(--md-on-surface);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color .16s var(--md-ease), border-color .16s var(--md-ease), color .16s var(--md-ease);
+  -webkit-tap-highlight-color: transparent;
+}
+.card-qcopy .ms { font-size: 16px; color: var(--md-secondary); }
+.card-qcopy:hover {
+  background: var(--md-secondary);
+  border-color: var(--md-secondary);
+  color: var(--md-on-secondary);
+}
+.card-qcopy:hover .ms { color: var(--md-on-secondary); }
+.card-qcopy.done {
+  background: var(--md-success);
+  border-color: var(--md-success);
+  color: var(--md-on-success);
+}
+.card-qcopy.done .ms { color: var(--md-on-success); }
 
 .yt-card {
   width: 272px;
   display: flex;
   flex-direction: column;
-  border-radius: 16px;
+  border-radius: 18px;
   background: var(--md-surface-low);
+  border: 1px solid var(--md-outline-variant);
   text-decoration: none;
   color: inherit;
   overflow: hidden;
-  transition: background-color .18s var(--md-ease), box-shadow .18s var(--md-ease);
+  transition: background-color .18s var(--md-ease), box-shadow .18s var(--md-ease), border-color .18s var(--md-ease), transform .18s var(--md-ease);
 }
 .yt-card:hover {
   background: var(--md-surface-container);
+  border-color: var(--card-border-hover);
   box-shadow: var(--md-elev-1);
+  transform: translateY(-2px);
 }
+.yt-card .thumb-wrap { border-radius: 0; }
 .yt-play {
   position: absolute;
   z-index: 3;
@@ -901,41 +1083,99 @@ a { color: inherit; }
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  background: rgba(16, 12, 14, .78);
+  background: rgba(11, 21, 17, .82);
+  border: 1px solid rgba(242, 193, 78, .45);
   transition: background-color .2s var(--md-ease), transform .2s var(--md-ease);
 }
-.yt-card:hover .yt-play { background: #D41F1F; transform: scale(1.06); }
-.yt-card .card-body { padding: 10px 12px 12px; }
+.yt-card:hover .yt-play { background: #C91D26; border-color: #C91D26; transform: scale(1.06); }
+.yt-card .card-body { padding: 11px 12px 13px; }
 .yt-card .card-title { font-size: 13.5px; }
 
 .grid-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .grid-cards .game-card, .grid-cards .yt-card { width: auto; }
 
-.greet {
+.greet-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  margin: 0 0 20px;
+  padding: 20px;
+  background: #0F231A;
+  border: 1px solid rgba(242, 193, 78, .28);
+  color: #FAF6EE;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.greet-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  opacity: .92;
+  pointer-events: none;
+}
+.greet-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(6, 18, 12, .84) 0%, rgba(10, 26, 18, .62) 52%, rgba(24, 14, 16, .28) 100%);
+  pointer-events: none;
+}
+.greet-left, .greet-actions {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: center;
   gap: 14px;
-  margin: 0 0 18px;
 }
-.greet .avatar {
-  width: 52px;
-  height: 52px;
+.greet-actions { flex-wrap: wrap; gap: 8px; }
+.greet-banner .avatar {
+  width: 56px;
+  height: 56px;
   flex-shrink: 0;
   border-radius: 9999px;
   overflow: hidden;
-  border: 2px solid var(--md-primary-container);
+  border: 2.5px solid #F2C14E;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35);
 }
-.greet .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.greet h1 { font-size: clamp(22px, 3.6vw, 30px); }
-.greet p { margin: 4px 0 0; color: var(--md-on-surface-variant); font-size: 14px; }
+.greet-banner .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.greet-banner h1 {
+  font-size: clamp(22px, 3.6vw, 31px);
+  color: #FFFFFF;
+  text-shadow: 0 1px 10px rgba(4, 12, 8, .55);
+}
+.greet-banner p {
+  margin: 4px 0 0;
+  color: #E7F0EA;
+  font-size: 14px;
+  line-height: 1.45;
+  max-width: 52ch;
+  text-shadow: 0 1px 8px rgba(4, 12, 8, .55);
+}
+.greet-banner .m3-btn-outlined {
+  color: #FAF6EE;
+  border-color: rgba(250, 246, 238, .38);
+  background: rgba(11, 21, 17, .42);
+}
+.greet-banner .m3-btn-outlined:hover {
+  background: rgba(250, 246, 238, .14);
+  border-color: #F2C14E;
+}
 
 .hero {
   position: relative;
   border-radius: 28px;
   overflow: hidden;
-  min-height: 340px;
-  margin-bottom: 24px;
-  background: var(--md-surface-container);
+  min-height: 350px;
+  margin-bottom: 26px;
+  background: #0F2119;
+  border: 1px solid var(--md-outline-variant);
+  box-shadow: var(--md-elev-2);
 }
 .hero-slides { position: absolute; inset: 0; z-index: 0; }
 .hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .6s var(--md-ease); }
@@ -946,7 +1186,7 @@ a { color: inherit; }
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(180deg, rgba(16, 12, 14, .18) 0%, rgba(16, 12, 14, .72) 55%, rgba(16, 12, 14, .92) 100%);
+  background: linear-gradient(180deg, rgba(7, 18, 13, .26) 0%, rgba(7, 18, 13, .76) 56%, rgba(7, 18, 13, .95) 100%);
 }
 .hero-body {
   position: relative;
@@ -954,14 +1194,14 @@ a { color: inherit; }
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  min-height: 340px;
-  padding: 20px;
+  min-height: 350px;
+  padding: 22px;
   gap: 14px;
-  color: #F6ECEF;
+  color: #FAF6EE;
 }
-.hero-panel { max-width: 560px; }
-.hero-panel h2 { font-size: clamp(24px, 4.4vw, 38px); margin: 0 0 6px; color: #FFFFFF; }
-.hero-panel p { margin: 0 0 12px; color: #E2D5DA; font-size: 14px; line-height: 1.5; max-width: 48ch; }
+.hero-panel { max-width: 580px; }
+.hero-panel h2 { font-size: clamp(26px, 4.4vw, 40px); margin: 0 0 8px; color: #FFFFFF; }
+.hero-panel p { margin: 0 0 14px; color: #DDE8E1; font-size: 14.5px; line-height: 1.5; max-width: 50ch; }
 .hero-swap { display: inline-block; transition: opacity .22s var(--md-ease), transform .25s var(--md-ease); }
 .hero-swap.out { opacity: 0; transform: translateY(6px); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -972,9 +1212,9 @@ a { color: inherit; }
   gap: 6px;
   height: 30px;
   padding: 0 12px;
-  border-radius: 8px;
+  border-radius: 9999px;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--md-on-surface);
   background: var(--md-surface-high);
   border: 1px solid var(--md-outline-variant);
@@ -982,14 +1222,20 @@ a { color: inherit; }
 .chip .ms { font-size: 16px; }
 .chip.gold { color: var(--md-on-secondary-container); background: var(--md-secondary-container); border-color: transparent; }
 .chip.sage { color: var(--md-on-success-container); background: var(--md-success-container); border-color: transparent; }
+.chip.crimson { color: #FFFFFF; background: #B82030; border-color: transparent; }
 .hero-panel .chip {
-  background: rgba(22, 17, 20, .8);
+  background: rgba(11, 26, 19, .84);
   border-color: rgba(255, 255, 255, .24);
   color: #FFFFFF;
 }
 .hero-panel .chip.gold {
-  background: var(--md-secondary);
-  color: var(--md-on-secondary);
+  background: #F2C14E;
+  color: #2B1E00;
+  border-color: transparent;
+}
+.hero-panel .chip.crimson {
+  background: #C92737;
+  color: #FFFFFF;
   border-color: transparent;
 }
 .hero-nav { display: flex; align-items: center; gap: 10px; }
@@ -1001,20 +1247,57 @@ a { color: inherit; }
   border: 0;
   padding: 0;
   cursor: pointer;
-  background: rgba(255, 255, 255, .38);
+  background: rgba(255, 255, 255, .42);
   transition: width .25s var(--md-ease), background-color .25s var(--md-ease);
 }
-.hero-dot.on { width: 24px; background: var(--md-secondary); }
+.hero-dot.on { width: 26px; background: #F2C14E; }
 .hero-arrows { display: flex; gap: 6px; margin-left: auto; }
-.hero-arrows .m3-icon-btn {
-  background: rgba(22, 17, 20, .72);
-  color: #FFFFFF;
+.hero-arrows .m3-icon-btn { background: rgba(11, 26, 19, .78); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, .18); }
+.hero-arrows .m3-icon-btn:hover { background: rgba(11, 26, 19, .96); border-color: #F2C14E; }
+
+.festive-panel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 18px;
+  background: #0F231A;
+  border: 1px solid rgba(242, 193, 78, .28);
 }
-.hero-arrows .m3-icon-btn:hover { background: rgba(22, 17, 20, .92); }
+.festive-panel-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .88;
+  pointer-events: none;
+}
+.festive-panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(7, 20, 14, .76) 0%, rgba(12, 30, 21, .52) 55%, rgba(65, 14, 22, .34) 100%);
+  pointer-events: none;
+}
+.festive-panel > *:not(.festive-panel-bg) { position: relative; z-index: 2; }
+.festive-panel .sec-head { margin-bottom: 14px; }
+.festive-panel .sec-title { color: #FFFFFF; }
+.festive-panel .m3-list {
+  background: rgba(11, 24, 18, .76);
+  border-color: rgba(250, 246, 238, .18);
+  color: #FAF6EE;
+}
+.festive-panel .m3-list-item + .m3-list-item { border-top-color: rgba(250, 246, 238, .14); }
+.festive-panel .m3-list-title { color: #FFFFFF; }
+.festive-panel .m3-list-sub { color: #CEDDD4; }
+.festive-panel .m3-list-trail { color: #F2C14E; }
+.festive-panel button.m3-list-item:hover, .festive-panel a.m3-list-item:hover {
+  background: rgba(250, 246, 238, .08);
+}
 
 .m3-list {
   background: var(--md-surface-low);
-  border-radius: 16px;
+  border-radius: 18px;
   overflow: hidden;
   border: 1px solid var(--md-outline-variant);
 }
@@ -1034,16 +1317,13 @@ a { color: inherit; }
   cursor: pointer;
   transition: background-color .16s var(--md-ease);
 }
-.m3-list-item + .m3-list-item {
-  border-top: 1px solid var(--md-outline-variant);
-}
-button.m3-list-item:hover, a.m3-list-item:hover {
-  background: color-mix(in srgb, var(--md-on-surface) 6%, transparent);
-}
+.m3-list-item + .m3-list-item { border-top: 1px solid var(--md-outline-variant); }
+button.m3-list-item:hover, a.m3-list-item:hover { background: color-mix(in srgb, var(--md-on-surface) 6%, transparent); }
 div.m3-list-item { cursor: default; }
 .m3-list-lead {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
   border-radius: 9999px;
   display: flex;
   align-items: center;
@@ -1053,6 +1333,7 @@ div.m3-list-item { cursor: default; }
   color: var(--md-on-primary-container);
   font-weight: 700;
   font-size: 15px;
+  font-variant-numeric: tabular-nums;
 }
 .m3-list-lead.secondary { background: var(--md-secondary-container); color: var(--md-on-secondary-container); }
 .m3-list-lead.success { background: var(--md-success-container); color: var(--md-on-success-container); }
@@ -1060,7 +1341,7 @@ div.m3-list-item { cursor: default; }
 .m3-list-lead.discord { background: #5865F2; color: #FFFFFF; }
 .m3-list-lead svg { width: 20px; height: 20px; display: block; }
 .m3-list-text { flex: 1; min-width: 0; }
-.m3-list-title { font-weight: 500; font-size: 15px; color: var(--md-on-surface); }
+.m3-list-title { font-weight: 600; font-size: 15px; color: var(--md-on-surface); }
 .m3-list-sub { font-size: 13px; color: var(--md-on-surface-variant); margin-top: 2px; line-height: 1.4; }
 .m3-list-trail { color: var(--md-on-surface-variant); flex-shrink: 0; }
 
@@ -1068,7 +1349,7 @@ div.m3-list-item { cursor: default; }
   display: flex;
   gap: 12px;
   overflow-x: auto;
-  padding: 4px 16px 8px;
+  padding: 4px 16px 10px;
   margin: 0 -16px;
   scrollbar-width: none;
   scroll-snap-type: x proximity;
@@ -1076,7 +1357,7 @@ div.m3-list-item { cursor: default; }
 .bubbles::-webkit-scrollbar { display: none; }
 .bubble {
   flex: 0 0 auto;
-  width: 72px;
+  width: 74px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1093,9 +1374,9 @@ div.m3-list-item { cursor: default; }
   border-radius: 9999px;
   padding: 2px;
   border: 2px solid var(--md-outline-variant);
-  transition: border-color .2s var(--md-ease);
+  transition: border-color .2s var(--md-ease), transform .2s var(--md-ease);
 }
-.bubble:hover .ring { border-color: var(--md-primary); }
+.bubble:hover .ring { border-color: var(--md-secondary); transform: translateY(-2px); }
 .bubble .ring img, .bubble .ring .bi {
   width: 100%;
   height: 100%;
@@ -1111,7 +1392,7 @@ div.m3-list-item { cursor: default; }
   font-size: 12px;
   font-weight: 500;
   color: var(--md-on-surface-variant);
-  max-width: 72px;
+  max-width: 74px;
   text-align: center;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1119,12 +1400,20 @@ div.m3-list-item { cursor: default; }
 }
 .bubble:hover .bl { color: var(--md-on-surface); }
 
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
 .filters {
   display: flex;
   gap: 8px;
   overflow-x: auto;
   padding: 2px 16px 10px;
-  margin: 0 -16px 16px;
+  margin: 0 -16px 8px;
   scrollbar-width: none;
 }
 .filters::-webkit-scrollbar { display: none; }
@@ -1135,47 +1424,47 @@ div.m3-list-item { cursor: default; }
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 32px;
+  height: 36px;
   padding: 0 14px;
-  border-radius: 8px;
-  border: 1px solid var(--md-outline);
+  border-radius: 9999px;
+  border: 1px solid var(--md-outline-variant);
   cursor: pointer;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 13.5px;
   color: var(--md-on-surface-variant);
-  background: transparent;
+  background: var(--md-surface-low);
   transition: background-color .18s var(--md-ease), color .18s var(--md-ease), border-color .18s var(--md-ease);
 }
-.fchip:hover { background: color-mix(in srgb, var(--md-on-surface) 8%, transparent); color: var(--md-on-surface); }
+.fchip:hover { background: var(--md-surface-high); color: var(--md-on-surface); border-color: var(--md-outline); }
 .fchip.active {
-  color: var(--md-on-secondary-container);
-  background: var(--md-secondary-container);
-  border-color: transparent;
-  padding-left: 10px;
+  color: var(--md-on-crimson);
+  background: var(--md-crimson);
+  border-color: var(--md-crimson);
+  padding-left: 11px;
 }
 .fchip .ms { font-size: 16px; display: none; }
 .fchip.active .ms { display: inline-flex; }
-.fchip .n { opacity: .75; font-size: 12px; }
+.fchip .n { opacity: .82; font-size: 12px; font-variant-numeric: tabular-nums; }
 .empty { padding: 48px 16px; text-align: center; color: var(--md-on-surface-variant); grid-column: 1 / -1; }
-.empty .ms { font-size: 36px; margin-bottom: 10px; display: block; color: var(--md-outline); }
+.empty .ms { font-size: 36px; margin-bottom: 10px; display: block; color: var(--md-secondary); }
 
 .back-btn { margin-bottom: 14px; }
 .detail { display: grid; grid-template-columns: 1fr; gap: 18px; }
-.detail-media .thumb-wrap { border-radius: 20px; }
+.detail-media .thumb-wrap { border-radius: 22px; border: 1px solid var(--md-outline-variant); }
 .detail-card {
   background: var(--md-surface-low);
   border: 1px solid var(--md-outline-variant);
-  border-radius: 20px;
-  padding: 20px;
+  border-radius: 22px;
+  padding: 22px;
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 .detail-card h1 { font-size: clamp(24px, 3.6vw, 32px); }
-.detail-cat { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--md-primary); margin-bottom: 4px; }
+.detail-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
 .by { display: flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--md-on-surface-variant); }
-.by img { width: 24px; height: 24px; border-radius: 9999px; object-fit: cover; }
-.by b { color: var(--md-on-surface); font-weight: 500; }
+.by img { width: 26px; height: 26px; border-radius: 9999px; object-fit: cover; border: 1.5px solid var(--md-secondary); }
+.by b { color: var(--md-on-surface); font-weight: 600; }
 .by .verified { color: var(--md-secondary); font-size: 18px; }
 .dstats {
   display: grid;
@@ -1183,18 +1472,20 @@ div.m3-list-item { cursor: default; }
   gap: 1px;
   background: var(--md-outline-variant);
   border: 1px solid var(--md-outline-variant);
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
+  font-variant-numeric: tabular-nums;
 }
 .dstat { padding: 10px 12px; background: var(--md-surface-container); }
 .dstat .v { font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 6px; color: var(--md-on-surface); }
-.dstat .v .ms { font-size: 16px; color: var(--md-primary); }
+.dstat .v .ms { font-size: 16px; color: var(--md-secondary); }
 .dstat .l { font-size: 11.5px; color: var(--md-on-surface-variant); margin-top: 2px; }
 .copy-main { height: 48px; font-size: 15px; }
 .copy-main .lbl-ok { display: none; }
 .copy-main.done .lbl-def { display: none !important; }
 .copy-main.done .lbl-ok { display: inline-flex; align-items: center; gap: 8px; }
 .copy-main.done { background: var(--md-success); color: var(--md-on-success); }
+.detail-btn-row { display: grid; grid-template-columns: 1fr; gap: 8px; }
 
 .m3-seg {
   display: inline-flex;
@@ -1216,7 +1507,7 @@ div.m3-list-item { cursor: default; }
   border: 0;
   background: transparent;
   cursor: pointer;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 13.5px;
   color: var(--md-on-surface);
   transition: background-color .18s var(--md-ease), color .18s var(--md-ease);
@@ -1274,7 +1565,7 @@ div.m3-list-item { cursor: default; }
   border: 1px solid var(--md-outline-variant);
   border-radius: 16px;
 }
-.desc-card p { margin: 0; color: var(--md-on-surface-variant); line-height: 1.65; font-size: 14.5px; }
+.desc-card p { margin: 0; color: var(--md-on-surface-variant); line-height: 1.65; font-size: 14.5px; max-width: 68ch; }
 .howto {
   padding: 18px;
   background: var(--md-surface-low);
@@ -1296,6 +1587,7 @@ div.m3-list-item { cursor: default; }
   color: var(--md-on-primary-container);
   font-weight: 700;
   font-size: 12px;
+  font-variant-numeric: tabular-nums;
 }
 .socials { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
@@ -1307,7 +1599,7 @@ div.m3-list-item { cursor: default; }
   display: none;
   align-items: center;
   gap: 10px;
-  height: 56px;
+  height: 54px;
   padding: 0 20px;
   border: 0;
   border-radius: 16px;
@@ -1322,15 +1614,35 @@ div.m3-list-item { cursor: default; }
 .m3-fab.show { display: inline-flex; }
 
 .tool-hero {
-  border-radius: 28px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
   padding: 24px 20px;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
   display: flex;
   flex-direction: column;
   gap: 18px;
-  background: var(--md-surface-container);
-  border: 1px solid var(--md-outline-variant);
+  background: #0F231A;
+  border: 1px solid rgba(242, 193, 78, .3);
+  color: #FAF6EE;
 }
+.tool-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .88;
+  pointer-events: none;
+}
+.tool-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, rgba(6, 18, 12, .84) 0%, rgba(12, 30, 21, .60) 56%, rgba(65, 14, 22, .32) 100%);
+  pointer-events: none;
+}
+.tool-hero > *:not(.tool-hero-bg) { position: relative; z-index: 2; }
 .tool-mark {
   width: 72px;
   height: 72px;
@@ -1339,22 +1651,23 @@ div.m3-list-item { cursor: default; }
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--md-primary-container);
-  color: var(--md-on-primary-container);
+  background: rgba(184, 32, 48, .88);
+  color: #FFFFFF;
+  border: 1px solid rgba(242, 193, 78, .45);
 }
-.tool-mark.sage { background: var(--md-success-container); color: var(--md-on-success-container); }
+.tool-mark.sage { background: rgba(21, 74, 54, .92); color: #C9F6E1; }
 .tool-mark svg { width: 38px; height: 38px; display: block; }
-.tool-hero h1 { font-size: clamp(28px, 4.4vw, 38px); margin-bottom: 8px; }
-.tool-hero p.lead { margin: 0 0 18px; color: var(--md-on-surface-variant); font-size: 14.5px; line-height: 1.6; max-width: 58ch; }
-.info-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+.tool-hero h1 { font-size: clamp(28px, 4.4vw, 38px); margin-bottom: 8px; color: #FFFFFF; }
+.tool-hero p.lead { margin: 0 0 18px; color: #D7E5DD; font-size: 14.5px; line-height: 1.6; max-width: 58ch; }
+.info-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 26px; }
 .info-card {
   padding: 18px;
-  border-radius: 16px;
+  border-radius: 18px;
   background: var(--md-surface-low);
   border: 1px solid var(--md-outline-variant);
 }
-.info-card h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
-.info-card h3 .ms { color: var(--md-primary); font-size: 20px; }
+.info-card h2, .info-card h3 { margin: 0 0 6px; font-family: var(--md-display); font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.info-card h2 .ms, .info-card h3 .ms { color: var(--md-secondary); font-size: 20px; }
 .info-card p { margin: 0; color: var(--md-on-surface-variant); font-size: 13.5px; line-height: 1.55; }
 .note {
   display: flex;
@@ -1367,7 +1680,7 @@ div.m3-list-item { cursor: default; }
   background: var(--md-surface-container);
   border: 1px solid var(--md-outline-variant);
 }
-.note .ms { color: var(--md-primary); flex-shrink: 0; }
+.note .ms { color: var(--md-secondary); flex-shrink: 0; }
 
 .unlock-track { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 12px; }
 .unlock-card {
@@ -1380,7 +1693,7 @@ div.m3-list-item { cursor: default; }
 .unlock-card.is-locked { opacity: .45; pointer-events: none; }
 .unlock-card.is-wait { border-color: var(--md-secondary); }
 .unlock-card.is-done { border-color: var(--md-success); background: var(--md-success-container); color: var(--md-on-success-container); }
-.unlock-card.is-done p { color: var(--md-on-success-container); opacity: .88; }
+.unlock-card.is-done p { color: var(--md-on-success-container); opacity: .9; }
 .uc-top { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
 .uc-num {
   width: 32px;
@@ -1391,11 +1704,12 @@ div.m3-list-item { cursor: default; }
   justify-content: center;
   font-weight: 700;
   font-size: 14px;
+  font-variant-numeric: tabular-nums;
   color: var(--md-on-primary-container);
   background: var(--md-primary-container);
 }
 .unlock-card.is-done .uc-num { background: var(--md-success); color: var(--md-on-success); }
-.unlock-card h3 { margin: 0; font-size: 16px; font-weight: 700; }
+.unlock-card h3 { margin: 0; font-family: var(--md-display); font-size: 17px; font-weight: 700; }
 .unlock-card p { margin: 0 0 14px; color: var(--md-on-surface-variant); font-size: 13.5px; line-height: 1.55; }
 .unlock-target {
   display: none;
@@ -1411,9 +1725,9 @@ div.m3-list-item { cursor: default; }
   line-height: 1.4;
 }
 .unlock-target.show { display: flex; }
-.unlock-target svg { width: 18px; height: 18px; color: #D41F1F; flex-shrink: 0; }
+.unlock-target svg { width: 18px; height: 18px; color: #C91D26; flex-shrink: 0; }
 .unlock-target span { min-width: 0; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-.unlock-status { display: none; align-items: center; gap: 10px; margin-top: 14px; font-size: 13.5px; font-weight: 500; color: var(--md-secondary); }
+.unlock-status { display: none; align-items: center; gap: 10px; margin-top: 14px; font-size: 13.5px; font-weight: 600; color: var(--md-secondary); font-variant-numeric: tabular-nums; }
 .unlock-status.show { display: flex; animation: viewIn .25s var(--md-ease) both; }
 .unlock-status.is-ok { color: var(--md-on-success-container); }
 .ring-timer { width: 22px; height: 22px; transform: rotate(-90deg); flex-shrink: 0; }
@@ -1434,7 +1748,7 @@ div.m3-list-item { cursor: default; }
 }
 .check-ic .ms { font-size: 15px; }
 .m3-linear-progress {
-  height: 4px;
+  height: 5px;
   border-radius: 9999px;
   background: var(--md-surface-highest);
   overflow: hidden;
@@ -1475,17 +1789,18 @@ div.m3-list-item { cursor: default; }
   background: var(--md-secondary-container);
   color: var(--md-on-secondary-container);
 }
-.unlock-result.is-open p { color: var(--md-on-secondary-container); opacity: .9; }
+.unlock-result.is-open p { color: var(--md-on-secondary-container); opacity: .92; }
 .unlock-result.is-open .ur-ic { background: var(--md-secondary); color: var(--md-on-secondary); }
-.unlock-result h3 { margin: 0 0 4px; font-size: 17px; font-weight: 700; }
+.unlock-result h3 { margin: 0 0 4px; font-family: var(--md-display); font-size: 18px; font-weight: 700; }
 .unlock-result p { margin: 0; color: var(--md-on-surface-variant); font-size: 13.5px; line-height: 1.5; }
 
 .code-card {
-  padding: 22px;
+  padding: 24px;
   margin-bottom: 28px;
-  border-radius: 20px;
+  border-radius: 22px;
   background: var(--md-secondary-container);
   color: var(--md-on-secondary-container);
+  border: 1px solid color-mix(in srgb, var(--md-secondary) 35%, transparent);
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1493,49 +1808,107 @@ div.m3-list-item { cursor: default; }
 }
 .code-big {
   font-family: var(--md-mono);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(32px, 8vw, 52px);
   letter-spacing: .06em;
   line-height: 1;
 }
+.code-sub-label {
+  margin: 8px 0 0;
+  font-size: 14px;
+  max-width: 48ch;
+  opacity: .92;
+  line-height: 1.5;
+}
 
 .profile {
-  padding: 24px;
+  overflow: hidden;
   border-radius: 24px;
   background: var(--md-surface-low);
   border: 1px solid var(--md-outline-variant);
+  max-width: 860px;
+}
+.profile-banner {
+  position: relative;
+  height: 124px;
+  overflow: hidden;
+  background: #0F231A;
+}
+.profile-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: .68;
+}
+.profile-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(9, 24, 17, .25) 0%, rgba(9, 24, 17, .78) 100%);
+}
+.profile-inner {
+  padding: 22px 24px 26px;
   display: flex;
   flex-direction: column;
   gap: 20px;
-  max-width: 840px;
 }
 .profile .pic {
-  width: 112px;
-  height: 112px;
+  width: 108px;
+  height: 108px;
+  margin-top: -54px;
+  position: relative;
+  z-index: 2;
   border-radius: 24px;
   object-fit: cover;
-  border: 1px solid var(--md-outline-variant);
+  border: 3px solid var(--md-secondary);
+  background: var(--md-surface-low);
+  box-shadow: var(--md-elev-2);
 }
 .profile h2 { font-size: clamp(22px, 3.6vw, 28px); margin-bottom: 8px; }
-.profile p { color: var(--md-on-surface-variant); line-height: 1.65; margin: 0 0 16px; font-size: 14.5px; }
+.profile p { color: var(--md-on-surface-variant); line-height: 1.65; margin: 0 0 16px; font-size: 14.5px; max-width: 65ch; }
 .profile p b { color: var(--md-on-surface); font-weight: 700; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .footer {
-  margin-top: 32px;
-  padding: 20px;
-  border-radius: 20px;
-  background: var(--md-surface-low);
-  border: 1px solid var(--md-outline-variant);
+  position: relative;
+  overflow: hidden;
+  margin-top: 36px;
+  padding: 24px 22px;
+  border-radius: 24px;
+  background: #0E2119;
+  border: 1px solid rgba(242, 193, 78, .28);
+  color: #FAF6EE;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   align-items: flex-start;
 }
-.footer .fb { display: flex; align-items: center; gap: 12px; }
-.footer .fb img { width: 36px; height: 36px; border-radius: 10px; object-fit: cover; }
-.footer small { color: var(--md-on-surface-variant); font-size: 12px; }
+.footer-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+  opacity: .9;
+  pointer-events: none;
+}
+.footer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(6, 18, 12, .84) 0%, rgba(11, 28, 20, .58) 54%, rgba(36, 14, 18, .32) 100%);
+  pointer-events: none;
+}
+.footer > *:not(.footer-bg) { position: relative; z-index: 2; }
+.footer .fb { display: flex; align-items: center; gap: 14px; }
+.footer .fb img { width: 42px; height: 42px; border-radius: 12px; object-fit: cover; border: 2px solid #F2C14E; }
+.footer .fb-title { font-family: var(--md-display); font-weight: 800; font-size: 16px; color: #FFFFFF; }
+.footer small { color: #D3E1D9; font-size: 12.5px; display: block; margin-top: 2px; }
+.footer .m3-btn-outlined { color: #FAF6EE; border-color: rgba(250, 246, 238, .36); background: rgba(11, 21, 17, .42); }
+.footer .m3-btn-outlined:hover { background: rgba(250, 246, 238, .14); border-color: #F2C14E; }
 
 .snackbar {
   position: fixed;
@@ -1547,9 +1920,9 @@ div.m3-list-item { cursor: default; }
   gap: 10px;
   min-height: 48px;
   max-width: calc(100vw - 32px);
-  padding: 8px 16px;
-  border-radius: 8px;
-  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 12px;
+  font-weight: 600;
   font-size: 14px;
   background: var(--md-inverse-surface);
   color: var(--md-inverse-on-surface);
@@ -1588,6 +1961,7 @@ div.m3-list-item { cursor: default; }
   overflow: auto;
   border-radius: 28px 28px 0 0;
   background: var(--md-surface-high);
+  border: 1px solid var(--md-outline-variant);
   box-shadow: var(--md-elev-3);
   transform: translateY(24px);
   opacity: 0;
@@ -1595,7 +1969,7 @@ div.m3-list-item { cursor: default; }
 }
 .modal.open .sheet { transform: none; opacity: 1; }
 .sheet-handle {
-  width: 32px;
+  width: 36px;
   height: 4px;
   border-radius: 9999px;
   background: var(--md-on-surface-variant);
@@ -1613,7 +1987,7 @@ div.m3-list-item { cursor: default; }
   background: var(--md-surface-high);
   border-bottom: 1px solid var(--md-outline-variant);
 }
-.sheet-head h2 { margin: 0; font-size: 20px; font-weight: 700; }
+.sheet-head h2 { margin: 0; font-family: var(--md-display); font-size: 20px; font-weight: 700; }
 .sheet-head p { margin: 4px 0 0; color: var(--md-on-surface-variant); font-size: 13.5px; line-height: 1.45; }
 .sheet-seg-wrap { padding: 14px 24px 0; }
 .sheet .m3-seg { display: flex; width: 100%; }
@@ -1639,6 +2013,7 @@ div.m3-list-item { cursor: default; }
   color: var(--md-on-primary-container);
   font-weight: 700;
   font-size: 13px;
+  font-variant-numeric: tabular-nums;
 }
 .exec-step h3 { margin: 0 0 3px; font-size: 14.5px; font-weight: 700; }
 .exec-step p { margin: 0; color: var(--md-on-surface-variant); font-size: 13.5px; line-height: 1.5; }
@@ -1677,10 +2052,18 @@ div.m3-list-item { cursor: default; }
 }
 .sheet-actions .m3-btn { flex: 1; }
 
+@media (max-width: 599px) {
+  .search-bar .search-lead { display: none; }
+  .search-bar { padding: 0 4px; gap: 0; }
+  .search-bar .m3-icon-btn { width: 36px; height: 36px; }
+  .search-avatar { width: 32px; height: 32px; margin-left: 2px; }
+  .search-bar input { padding-left: 4px; font-size: 14px; }
+}
+
 @media (min-width: 600px) {
   :root { --bottom-h: 0px; }
   body { padding-left: var(--rail-w); padding-bottom: 0; }
-  .topbar { left: var(--rail-w); padding: 0 24px; }
+  .topbar { left: var(--rail-w); padding: 10px 24px 0; }
   .bottom-nav { display: none; }
   .nav-rail { display: flex; }
   #btnMenuTop { display: none; }
@@ -1688,7 +2071,7 @@ div.m3-list-item { cursor: default; }
   .row-wrap, .bubbles, .filters { margin-left: -24px; margin-right: -24px; }
   .row-scroll, .bubbles, .filters { padding-left: 24px; padding-right: 24px; scroll-padding: 0 24px; }
   .row-wrap { --thumb-h: 118px; }
-  .game-card { width: 208px; }
+  .game-card { width: 214px; }
   .grid-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .hero-body { padding: 28px; }
   .yt-card { width: 296px; }
@@ -1697,11 +2080,13 @@ div.m3-list-item { cursor: default; }
   .unlock-result { flex-direction: row; align-items: center; }
   .unlock-result .grow { flex: 1; }
   .code-card { flex-direction: row; align-items: center; justify-content: space-between; }
-  .profile { flex-direction: row; align-items: flex-start; padding: 28px; }
+  .profile-inner { flex-direction: row; align-items: flex-start; padding: 24px 28px 28px; }
+  .profile .pic { margin-top: -58px; }
   .footer { flex-direction: row; align-items: center; justify-content: space-between; }
   .modal { align-items: center; padding: 24px; }
   .sheet { border-radius: 28px; }
   .sheet-handle { display: none; }
+  .detail-btn-row { grid-template-columns: 1fr 1fr; }
 }
 
 @media (min-width: 768px) {
@@ -1713,7 +2098,7 @@ div.m3-list-item { cursor: default; }
 
 @media (min-width: 1024px) {
   body { padding-left: var(--drawer-w); }
-  .topbar { left: var(--drawer-w); padding: 0 28px; }
+  .topbar { left: var(--drawer-w); padding: 10px 28px 0; }
   .nav-rail { display: none; }
   .drawer {
     transform: none;
@@ -1725,10 +2110,10 @@ div.m3-list-item { cursor: default; }
   #btnCloseDrawer { display: none; }
   .m3-fab { display: none !important; }
   .row-wrap { --thumb-h: 129px; }
-  .game-card { width: 224px; }
+  .game-card { width: 230px; }
   .grid-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .hero, .hero-body { min-height: 400px; }
-  .hero-body { padding: 32px; flex-direction: row; align-items: flex-end; justify-content: space-between; }
+  .hero, .hero-body { min-height: 410px; }
+  .hero-body { padding: 34px; flex-direction: row; align-items: flex-end; justify-content: space-between; }
   .hero-nav { flex-direction: column; align-items: flex-end; gap: 12px; }
   .detail { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: start; }
   .detail-side { position: sticky; top: calc(var(--top-h) + 16px); display: flex; flex-direction: column; gap: 14px; }
@@ -1743,6 +2128,7 @@ div.m3-list-item { cursor: default; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  #snowCanvas { display: none !important; }
 }
 </style>
 </head>
@@ -1771,7 +2157,29 @@ div.m3-list-item { cursor: default; }
     </symbol>
   </svg>
 
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
   <header class="topbar" id="topbar">
+    <div class="xmas-strand" aria-hidden="true">
+      <svg viewBox="0 0 1200 14" preserveAspectRatio="xMidYMin slice" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 2 Q40 11 80 2 T160 2 T240 2 T320 2 T400 2 T480 2 T560 2 T640 2 T720 2 T800 2 T880 2 T960 2 T1040 2 T1120 2 T1200 2" fill="none" stroke="rgba(108,212,167,0.52)" stroke-width="1.5"/>
+        <circle cx="40" cy="8" r="4.8" fill="rgba(230,57,70,0.22)"/><circle cx="40" cy="8" r="3" fill="#E63946"/>
+        <circle cx="120" cy="8" r="4.8" fill="rgba(242,193,78,0.24)"/><circle cx="120" cy="8" r="3" fill="#F2C14E"/>
+        <circle cx="200" cy="8" r="4.8" fill="rgba(82,199,148,0.22)"/><circle cx="200" cy="8" r="3" fill="#52C794"/>
+        <circle cx="280" cy="8" r="4.8" fill="rgba(230,57,70,0.22)"/><circle cx="280" cy="8" r="3" fill="#E63946"/>
+        <circle cx="360" cy="8" r="4.8" fill="rgba(242,193,78,0.24)"/><circle cx="360" cy="8" r="3" fill="#F2C14E"/>
+        <circle cx="440" cy="8" r="4.8" fill="rgba(82,199,148,0.22)"/><circle cx="440" cy="8" r="3" fill="#52C794"/>
+        <circle cx="520" cy="8" r="4.8" fill="rgba(230,57,70,0.22)"/><circle cx="520" cy="8" r="3" fill="#E63946"/>
+        <circle cx="600" cy="8" r="4.8" fill="rgba(242,193,78,0.24)"/><circle cx="600" cy="8" r="3" fill="#F2C14E"/>
+        <circle cx="680" cy="8" r="4.8" fill="rgba(82,199,148,0.22)"/><circle cx="680" cy="8" r="3" fill="#52C794"/>
+        <circle cx="760" cy="8" r="4.8" fill="rgba(230,57,70,0.22)"/><circle cx="760" cy="8" r="3" fill="#E63946"/>
+        <circle cx="840" cy="8" r="4.8" fill="rgba(242,193,78,0.24)"/><circle cx="840" cy="8" r="3" fill="#F2C14E"/>
+        <circle cx="920" cy="8" r="4.8" fill="rgba(82,199,148,0.22)"/><circle cx="920" cy="8" r="3" fill="#52C794"/>
+        <circle cx="1000" cy="8" r="4.8" fill="rgba(230,57,70,0.22)"/><circle cx="1000" cy="8" r="3" fill="#E63946"/>
+        <circle cx="1080" cy="8" r="4.8" fill="rgba(242,193,78,0.24)"/><circle cx="1080" cy="8" r="3" fill="#F2C14E"/>
+        <circle cx="1160" cy="8" r="4.8" fill="rgba(82,199,148,0.22)"/><circle cx="1160" cy="8" r="3" fill="#52C794"/>
+      </svg>
+    </div>
     <div class="top-search" id="searchWrap">
       <div class="search-bar">
         <button type="button" class="m3-icon-btn" id="btnMenuTop" aria-label="Abrir menú"><span class="ms">menu</span></button>
@@ -1779,7 +2187,6 @@ div.m3-list-item { cursor: default; }
         <label for="searchInput" class="sr-only">Buscar scripts</label>
         <input id="searchInput" type="search" placeholder="Buscar juegos o scripts…" autocomplete="off" spellcheck="false" aria-controls="searchDrop" aria-expanded="false" />
         <button type="button" class="search-clear" id="searchClear" aria-label="Limpiar búsqueda"><span class="ms sm">close</span></button>
-        <button type="button" class="m3-icon-btn" id="btnTheme" aria-label="Cambiar tema" title="Cambiar tema"><span class="ms" id="themeIcon">light_mode</span></button>
         <button type="button" class="search-avatar" data-nav="about" aria-label="Sobre Tobby" title="Sobre Tobby">
           <img src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="Tobby" />
         </button>
@@ -1802,17 +2209,18 @@ div.m3-list-item { cursor: default; }
   <div class="drawer-backdrop" id="sidebarBackdrop"></div>
   <aside class="drawer" id="sidebar" aria-label="Navegación">
     <div class="drawer-head">
-      <img src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="" />
+      <img class="drawer-head-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Christmas_Decoration_%28240000157%29.jpeg/1280px-Christmas_Decoration_%28240000157%29.jpeg" alt="" />
+      <img class="drawer-logo" src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="" />
       <div>
         <div class="t">Tobby Scripts</div>
-        <div class="s">Hub de scripts de Roblox</div>
+        <div class="s">Feliz navidad <span class="ms fill">park</span></div>
       </div>
       <button type="button" class="m3-icon-btn" id="btnCloseDrawer" aria-label="Cerrar menú" style="margin-left:auto"><span class="ms">close</span></button>
     </div>
     <nav class="drawer-nav">
       <button type="button" class="nav-item active" data-nav="home"><span class="ms">home</span> Inicio</button>
       <button type="button" class="nav-item" data-nav="scripts"><span class="ms">code</span> Scripts <span class="badge" id="navCount"></span></button>
-      <button type="button" class="nav-item" data-nav="nuevos"><span class="ms">new_releases</span> Nuevos</button>
+      <button type="button" class="nav-item" data-nav="nuevos"><span class="ms">featured_seasonal_and_gifts</span> Nuevos</button>
       <button type="button" class="nav-item" data-nav="videos"><span class="ms">play_circle</span> Videos</button>
       <div class="drawer-divider"></div>
       <div class="drawer-label">Herramientas</div>
@@ -1836,7 +2244,7 @@ div.m3-list-item { cursor: default; }
       <div class="page-head">
         <div>
           <h1 class="h-display">Scripts nuevos</h1>
-          <p>Los últimos scripts agregados al catálogo.</p>
+          <p>Los últimos regalos del catálogo listos para copiar en un toque.</p>
         </div>
         <button type="button" class="m3-btn m3-btn-tonal m3-btn-sm" data-nav="home"><span class="ms">arrow_back</span> Inicio</button>
       </div>
@@ -1849,6 +2257,7 @@ div.m3-list-item { cursor: default; }
           <h1 class="h-display">Todos los scripts</h1>
           <p id="scriptsCountText"></p>
         </div>
+        <button type="button" class="m3-btn m3-btn-outlined m3-btn-sm" id="btnResetFilters" hidden><span class="ms">restart_alt</span> Limpiar filtros</button>
       </div>
       <div class="filters" id="scriptFilters" role="tablist" aria-label="Categorías"></div>
       <div id="scriptsGrid" class="grid-cards"></div>
@@ -1896,19 +2305,25 @@ div.m3-list-item { cursor: default; }
         <div class="detail-side">
           <div class="detail-card">
             <div>
-              <div class="detail-cat" id="detailCat"></div>
               <h1 class="h-display" id="detailTitle"></h1>
+              <div class="detail-badges">
+                <span class="chip crimson" id="detailCat"></span>
+                <span class="chip gold"><span class="ms">key_off</span> Sin key</span>
+              </div>
             </div>
             <div class="by"><img src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="" /> <span>por <b>Tobby Scripts</b></span> <span class="ms fill verified" title="Verificado">verified</span></div>
             <button type="button" class="m3-btn m3-btn-secondary m3-btn-block copy-main" id="btnCopy">
               <span class="lbl-def" style="display:inline-flex;align-items:center;gap:8px"><span class="ms">content_copy</span> Copiar script</span>
               <span class="lbl-ok"><span class="ms">check</span> ¡Copiado!</span>
             </button>
-            <button type="button" class="m3-btn m3-btn-tonal m3-btn-block" id="btnExec"><span class="ms">terminal</span> Cómo ejecutar</button>
+            <div class="detail-btn-row">
+              <a class="m3-btn m3-btn-pine m3-btn-block" id="btnOpenRoblox" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24"><use href="#logo-roblox"/></svg> Abrir en Roblox</a>
+              <button type="button" class="m3-btn m3-btn-tonal m3-btn-block" id="btnExec"><span class="ms">terminal</span> Cómo ejecutar</button>
+            </div>
             <div class="dstats" id="detailMeta"></div>
           </div>
           <div class="howto">
-            <div style="font-weight:700;font-size:15px">Cómo ejecutarlo</div>
+            <div style="font-family:var(--md-display);font-weight:700;font-size:16px">Cómo ejecutarlo</div>
             <ol>
               <li>Entra al juego de esta tarjeta</li>
               <li>Copia el script con el botón dorado</li>
@@ -1927,22 +2342,23 @@ div.m3-list-item { cursor: default; }
 
     <section id="view-roblox-clon" class="view">
       <div class="tool-hero">
+        <img class="tool-hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Christmas_Lights_and_Bokeh.jpg/1280px-Christmas_Lights_and_Bokeh.jpg" alt="" loading="lazy" />
         <div class="tool-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#logo-roblox"/></svg></div>
         <div>
           <h1 class="h-display">Roblox Clon</h1>
           <p class="lead">Versión modificada de Roblox lista para usar con ArceusX y executors. Suscríbete, dale like al último video y desbloquea la descarga.</p>
           <div class="btn-row">
             <button type="button" class="m3-btn m3-btn-secondary" data-scroll="clon-unlock"><span class="ms">lock_open</span> Desbloquear descarga</button>
-            <button type="button" class="m3-btn m3-btn-tonal" data-nav="scripts"><span class="ms">code</span> Ir a scripts</button>
+            <button type="button" class="m3-btn m3-btn-filled" data-nav="scripts"><span class="ms">code</span> Ir a scripts</button>
           </div>
         </div>
       </div>
       <div class="info-grid">
-        <article class="info-card"><h3><span class="ms">verified_user</span> Hecho para ArceusX</h3><p>El clon está pensado para inyectar scripts con ArceusX sin pelearte con el cliente oficial.</p></article>
-        <article class="info-card"><h3><span class="ms">checklist</span> Dos pasos</h3><p>Suscríbete al canal y dale like al último video. En 5 segundos se verifica y se libera el link.</p></article>
-        <article class="info-card"><h3><span class="ms">smartphone</span> Listo para scripts</h3><p>Cuando el clon abre, copia cualquier script del hub y pégalo en el executor. Misma librería, otro cliente.</p></article>
+        <article class="info-card"><h2><span class="ms">verified_user</span> Hecho para ArceusX</h2><p>El clon está pensado para inyectar scripts con ArceusX sin pelearte con el cliente oficial.</p></article>
+        <article class="info-card"><h2><span class="ms">checklist</span> Dos pasos</h2><p>Suscríbete al canal y dale like al último video. En 5 segundos se verifica y se libera el link.</p></article>
+        <article class="info-card"><h2><span class="ms">smartphone</span> Listo para scripts</h2><p>Cuando el clon abre, copia cualquier script del hub y pégalo en el executor. Misma librería, otro cliente.</p></article>
       </div>
-      <div class="sec-head" id="clon-unlock"><h2 class="sec-title">Desbloquear el link</h2></div>
+      <div class="sec-head" id="clon-unlock"><h2 class="sec-title"><span class="ms sec-ic">featured_seasonal_and_gifts</span> Desbloquear el link</h2></div>
       <p class="muted" style="font-size:14px;margin:-4px 0 12px;max-width:640px">Completa los dos pasos. Cada uno te lleva a YouTube (canal y último video). Vuelve aquí: en 5 segundos se verifica y se desbloquea la descarga.</p>
       <div class="m3-linear-progress"><i id="unlockBar"></i></div>
       <div class="unlock-track">
@@ -1973,26 +2389,26 @@ div.m3-list-item { cursor: default; }
 
     <section id="view-ugphone" class="view">
       <div class="tool-hero">
+        <img class="tool-hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Holly_in_the_snow_%288399256430%29.jpg/1280px-Holly_in_the_snow_%288399256430%29.jpg" alt="" loading="lazy" />
         <div class="tool-mark sage" aria-hidden="true"><svg viewBox="0 0 38 42"><use href="#logo-ugphone"/></svg></div>
         <div>
           <h1 class="h-display">UgPhone</h1>
           <p class="lead">Teléfono Android en la nube para jugar Roblox y correr executors desde el navegador o el PC, sin calentar tu móvil. Ideal para AFK y para scripts 24/7.</p>
           <div class="btn-row">
             <a href="https://www.ugphone.com/toc-page/promotion/#/r?partner_id=7a777eaf-3f47-033d-af23-cce4f3492d47&invitation_code=tobby1" target="_blank" rel="noopener" class="m3-btn m3-btn-secondary"><span class="ms">confirmation_number</span> Canjear tobby1</a>
-            <a href="https://youtube.com/@tobby-scripts" target="_blank" rel="noopener" class="m3-btn m3-btn-tonal"><svg viewBox="0 0 24 24"><use href="#logo-youtube"/></svg> Tutoriales</a>
+            <a href="https://youtube.com/@tobby-scripts" target="_blank" rel="noopener" class="m3-btn m3-btn-filled"><svg viewBox="0 0 24 24"><use href="#logo-youtube"/></svg> Tutoriales</a>
           </div>
         </div>
       </div>
       <div class="info-grid">
-        <article class="info-card"><h3><span class="ms">cloud</span> Siempre encendido</h3><p>El Android vive en un servidor. Puedes dejar farm o AFK aunque apagues tu teléfono.</p></article>
-        <article class="info-card"><h3><span class="ms">sports_esports</span> Roblox + executor</h3><p>Instalas Roblox y tu executor dentro de UgPhone, igual que en un celular real.</p></article>
-        <article class="info-card"><h3><span class="ms">confirmation_number</span> Código tobby1</h3><p>Usa el código de invitación <b style="color:var(--md-on-surface)">tobby1</b> al registrarte para canjear la promo.</p></article>
+        <article class="info-card"><h2><span class="ms">cloud</span> Siempre encendido</h2><p>El Android vive en un servidor. Puedes dejar farm o AFK aunque apagues tu teléfono.</p></article>
+        <article class="info-card"><h2><span class="ms">sports_esports</span> Roblox + executor</h2><p>Instalas Roblox y tu executor dentro de UgPhone, igual que en un celular real.</p></article>
+        <article class="info-card"><h2><span class="ms">confirmation_number</span> Código tobby1</h2><p>Usa el código de invitación <b style="color:var(--md-on-surface)">tobby1</b> al registrarte para canjear la promo.</p></article>
       </div>
       <div class="code-card" id="ugphoneCodeBox">
         <div>
-          <div style="font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px">Código de invitación</div>
           <div class="code-big" id="ugphoneCode">tobby1</div>
-          <p style="margin:8px 0 0;font-size:14px;max-width:46ch;opacity:.9">Cópialo o canjéalo directo en UgPhone. Así aplicas la promo de Tobby al crear la cuenta.</p>
+          <p class="code-sub-label">Código de invitación oficial: cópialo o canjéalo directo en UgPhone para aplicar la promo de Tobby al crear tu cuenta.</p>
         </div>
         <div class="btn-row">
           <button type="button" class="m3-btn m3-btn-filled" id="btnCopyUgCode"><span class="ms">content_copy</span> Copiar código</button>
@@ -2029,16 +2445,19 @@ div.m3-list-item { cursor: default; }
     <section id="view-creditos" class="view">
       <div class="page-head"><div><h1 class="h-display">Créditos</h1><p>Desarrollo y mantenimiento de la plataforma.</p></div></div>
       <div class="profile">
-        <img class="pic" src="https://antihambreadoscriptteam.github.io/Foto/Miembros/TheRealBanHammer.png" alt="TheRealBanHammer" />
-        <div>
-          <h2 class="h-display">TheRealBanHammer</h2>
-          <p>Desarrollador apasionado por la tecnología y la creación de interfaces dinámicas. Como administrador principal, se enfoca en mantener el sitio optimizado, seguro y con un rendimiento excelente.</p>
-          <div class="tags">
-            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JS</span><span class="chip">Luau</span><span class="chip">Python</span>
-          </div>
-          <div class="btn-row" style="margin-top:18px">
-            <a class="m3-btn m3-btn-discord m3-btn-sm" href="https://discord.gg/rTGF5xhe3h" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg> Discord</a>
-            <a class="m3-btn m3-btn-yt m3-btn-sm" href="https://www.youtube.com/@Anti-HambreadoScript-Team" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#logo-youtube"/></svg> YouTube</a>
+        <div class="profile-banner"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Christmas_wreath_at_front_door.jpg/1280px-Christmas_wreath_at_front_door.jpg" alt="" loading="lazy" /></div>
+        <div class="profile-inner">
+          <img class="pic" src="https://antihambreadoscriptteam.github.io/Foto/Miembros/TheRealBanHammer.png" alt="TheRealBanHammer" />
+          <div>
+            <h2 class="h-display">TheRealBanHammer</h2>
+            <p>Desarrollador apasionado por la tecnología y la creación de interfaces dinámicas. Como administrador principal, se enfoca en mantener el sitio optimizado, seguro y con un rendimiento excelente.</p>
+            <div class="tags">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JS</span><span class="chip">Luau</span><span class="chip">Python</span>
+            </div>
+            <div class="btn-row" style="margin-top:18px">
+              <a class="m3-btn m3-btn-discord m3-btn-sm" href="https://discord.gg/rTGF5xhe3h" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg> Discord</a>
+              <a class="m3-btn m3-btn-yt m3-btn-sm" href="https://www.youtube.com/@Anti-HambreadoScript-Team" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#logo-youtube"/></svg> YouTube</a>
+            </div>
           </div>
         </div>
       </div>
@@ -2047,35 +2466,42 @@ div.m3-list-item { cursor: default; }
     <section id="view-about" class="view">
       <div class="page-head"><div><h1 class="h-display">Sobre Tobby</h1><p>Creador de Tobby Scripts.</p></div></div>
       <div class="profile">
-        <img class="pic" src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="Tobby" />
-        <div style="flex:1;min-width:0">
-          <p style="font-size:15.5px">¡Hola! Soy <b>Tobby</b>, creador de Tobby Scripts. Soy de Perú y abrí este canal el <b>23 de noviembre de 2023</b> para compartir scripts, herramientas y guías de Roblox que realmente me resultan útiles. Quiero que aquí encuentres recursos claros, prácticos y listos para usar. Esta página fue diseñada, desarrollada y hosteada por mi amigo <b>TheRealBanHammer</b>, quien me ayuda a mantener todo rápido, ordenado y fácil de encontrar.</p>
-          <div class="m3-list" style="margin-bottom:18px">
-            <div class="m3-list-item">
-              <div class="m3-list-lead"><span class="ms">public</span></div>
-              <div class="m3-list-text"><div class="m3-list-title">Desde</div><div class="m3-list-sub">Perú</div></div>
+        <div class="profile-banner"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Weihnachten_2014_%2816120533595%29.jpg/1280px-Weihnachten_2014_%2816120533595%29.jpg" alt="" loading="lazy" /></div>
+        <div class="profile-inner">
+          <img class="pic" src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="Tobby" />
+          <div style="flex:1;min-width:0">
+            <p style="font-size:15.5px">¡Hola! Soy <b>Tobby</b>, creador de Tobby Scripts. Soy de Perú y abrí este canal el <b>23 de noviembre de 2023</b> para compartir scripts, herramientas y guías de Roblox que realmente me resultan útiles. Quiero que aquí encuentres recursos claros, prácticos y listos para usar. Esta página fue diseñada, desarrollada y hosteada por mi amigo <b>TheRealBanHammer</b>, quien me ayuda a mantener todo rápido, ordenado y fácil de encontrar.</p>
+            <div class="m3-list" style="margin-bottom:18px">
+              <div class="m3-list-item">
+                <div class="m3-list-lead"><span class="ms">public</span></div>
+                <div class="m3-list-text"><div class="m3-list-title">Desde</div><div class="m3-list-sub">Perú</div></div>
+              </div>
+              <div class="m3-list-item">
+                <div class="m3-list-lead secondary"><span class="ms">calendar_today</span></div>
+                <div class="m3-list-text"><div class="m3-list-title">Canal creado</div><div class="m3-list-sub">23 nov 2023</div></div>
+              </div>
+              <div class="m3-list-item">
+                <div class="m3-list-lead success"><span class="ms">code_blocks</span></div>
+                <div class="m3-list-text"><div class="m3-list-title">Desarrollo</div><div class="m3-list-sub">TheRealBanHammer</div></div>
+              </div>
             </div>
-            <div class="m3-list-item">
-              <div class="m3-list-lead secondary"><span class="ms">calendar_today</span></div>
-              <div class="m3-list-text"><div class="m3-list-title">Canal creado</div><div class="m3-list-sub">23 nov 2023</div></div>
+            <div class="btn-row">
+              <a href="https://youtube.com/@tobby-scripts" target="_blank" rel="noopener" class="m3-btn m3-btn-yt"><svg viewBox="0 0 24 24"><use href="#logo-youtube"/></svg> YouTube</a>
+              <a href="https://discord.com/invite/VAcR3GpbVU" target="_blank" rel="noopener" class="m3-btn m3-btn-discord"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg> Discord</a>
             </div>
-            <div class="m3-list-item">
-              <div class="m3-list-lead success"><span class="ms">code_blocks</span></div>
-              <div class="m3-list-text"><div class="m3-list-title">Desarrollo</div><div class="m3-list-sub">TheRealBanHammer</div></div>
-            </div>
-          </div>
-          <div class="btn-row">
-            <a href="https://youtube.com/@tobby-scripts" target="_blank" rel="noopener" class="m3-btn m3-btn-yt"><svg viewBox="0 0 24 24"><use href="#logo-youtube"/></svg> YouTube</a>
-            <a href="https://discord.com/invite/VAcR3GpbVU" target="_blank" rel="noopener" class="m3-btn m3-btn-discord"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg> Discord</a>
           </div>
         </div>
       </div>
     </section>
 
     <footer class="footer">
+      <img class="footer-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Cozy_cabin_at_night_%2851080375076%29.jpg/1280px-Cozy_cabin_at_night_%2851080375076%29.jpg" alt="" />
       <div class="fb">
         <img src="https://tobby-scriptsxd.github.io/TobbyLogo2.jpg" alt="" />
-        <div><div style="font-weight:700">Tobby Scripts</div><small>Hecho con cariño por TheRealBanHammer · No afiliado a Roblox Corporation</small></div>
+        <div>
+          <div class="fb-title">Tobby Scripts · Felices Fiestas</div>
+          <small>Hecho con cariño por TheRealBanHammer · No afiliado a Roblox Corporation</small>
+        </div>
       </div>
       <div class="btn-row">
         <a class="m3-btn m3-btn-outlined m3-btn-sm" href="https://discord.com/invite/VAcR3GpbVU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg> Discord</a>
@@ -2127,7 +2553,7 @@ div.m3-list-item { cursor: default; }
       <div class="exec-pane" id="exec-pane-pc">
         <div class="exec-step"><div class="n">1</div><div><h3>Abre el executor de PC</h3><p>Lanza tu executor antes o junto a Roblox. Tiene que detectar el proceso del juego.</p></div></div>
         <div class="exec-step"><div class="n">2</div><div><h3>Entra al juego</h3><p>Únete a la experiencia de esta tarjeta. Inyecta cuando el personaje ya cargó, no en el menú de Roblox.</p></div></div>
-        <div class="exec-step"><div class="n">3</div><div><h3>Copia el script</h3><p>Pulsa <b style="color:var(--md-on-surface)">Copiar script</b> en esta página. No edites el código a menos que sepas qué cambia.</p></div></div>
+        <div class="exec-step"><div class="n">3</div><div><h3>Copia el script</h3><p>Pulsa <b style="color:var(--md-on-surface)">el botón dorado</b> en esta página. No edites el código a menos que sepas qué cambia.</p></div></div>
         <div class="exec-step"><div class="n">4</div><div><h3>Pega y ejecuta</h3><p>En el editor del executor: pegar y luego Execute. Si pide attach, haz attach al cliente de Roblox primero.</p></div></div>
         <div class="exec-step"><div class="n">5</div><div><h3>Si falla</h3><p>Cierra Roblox del todo (también del área de notificación), ábrelo, entra al juego e inyecta otra vez.</p></div></div>
       </div>
@@ -2522,6 +2948,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
                 icon: "fa-paw",
                 description: "Script OP para Ride a Pet.",
                 code: `loadstring(game:HttpGet("https://akazhub.netlify.app/script.lua"))()`
+            },
+            {
+                name: "Wings Fight",
+                category: "Combat",
+                icon: "fa-plane",
+                description: "Script OP para Wings Fight con ventajas de combate aéreo, farmeo rápido y mejoras automáticas.",
+                code: `loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/main/WingsFight"))()`
             }
         ];
 
@@ -2611,35 +3044,78 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
             "Steal an Egg V2": {"id": "steal-an-egg-v2", "placeId": 107778070777162, "thumbUrl": "https://tr.rbxcdn.com/180DAY-79e666901b2c722b06310d267bc6c152/768/432/Image/Png/noFilter", "iconUrl": "https://tr.rbxcdn.com/180DAY-7eb177590c11c54bd5746eccbd7e1a74/512/512/Image/Png/noFilter"},
             "Steal an Egg V3": {"id": "steal-an-egg-v3", "placeId": 107778070777162, "thumbUrl": "https://tr.rbxcdn.com/180DAY-875b2a6dc156ce6dd64eb637e73238ce/768/432/Image/Png/noFilter", "iconUrl": "https://tr.rbxcdn.com/180DAY-7eb177590c11c54bd5746eccbd7e1a74/512/512/Image/Png/noFilter"},
             "Muscle Legends": {"id": "muscle-legends", "placeId": 3623096087, "thumbUrl": "https://tr.rbxcdn.com/180DAY-445ec13cdfdb598442a03dc8ec35cbe2/768/432/Image/Png/noFilter", "iconUrl": "https://tr.rbxcdn.com/180DAY-ba399ebaba8cf9f42dc57e8c106ce818/512/512/Image/Png/noFilter"},
-            "Ride a Pet": {"id": "ride-a-pet", "placeId": 124216119978534, "thumbUrl": "https://tr.rbxcdn.com/180DAY-3ffbd41c5b51c95ae19350431588608e/768/432/Image/Png/noFilter", "iconUrl": "https://tr.rbxcdn.com/180DAY-c755a60786d092560f219b1bb7b18d3f/512/512/Image/Png/noFilter"}
+            "Ride a Pet": {"id": "ride-a-pet", "placeId": 124216119978534, "thumbUrl": "https://tr.rbxcdn.com/180DAY-3ffbd41c5b51c95ae19350431588608e/768/432/Image/Png/noFilter", "iconUrl": "https://tr.rbxcdn.com/180DAY-c755a60786d092560f219b1bb7b18d3f/512/512/Image/Png/noFilter"},
+            "Wings Fight": {"id": "wings-fight", "placeId": 88661816960259, "thumbUrl": "https://tr.rbxcdn.com/180DAY-1509074d0d2984b79ec48dbaede69b23/768/432/Image/Png/noFilter", "iconUrl": "https://tr.rbxcdn.com/180DAY-8b12b3e1e3db9b3893ae9c38eedbfa2f/512/512/Image/Png/noFilter"}
         };
 
         const LOGO = 'https://tobby-scriptsxd.github.io/TobbyLogo2.jpg';
+        const XMAS_IMG = {
+          welcome: 'https://images.unsplash.com/photo-1544397838-37a35169ebf0?auto=format&fit=crop&w=1400&q=80',
+          tools: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Glowing_Christmas_Tree_Lights_in_the_Winter_Night.jpg/1280px-Glowing_Christmas_Tree_Lights_in_the_Winter_Night.jpg'
+        };
         const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const FINE = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
         const $ = (s, r) => (r || document).querySelector(s);
         const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 
-        const THEME_KEY = 'tobby-m3-theme';
-        function applyTheme(t) {
-          const theme = t === 'light' ? 'light' : 'dark';
-          document.documentElement.setAttribute('data-theme', theme);
-          const meta = $('#metaThemeColor');
-          if (meta) meta.setAttribute('content', theme === 'light' ? '#FFF8F8' : '#161114');
-          const icon = $('#themeIcon');
-          if (icon) icon.textContent = theme === 'light' ? 'dark_mode' : 'light_mode';
+        document.documentElement.setAttribute('data-theme', 'dark');
+        const metaTheme = $('#metaThemeColor');
+        if (metaTheme) metaTheme.setAttribute('content', '#0B1511');
+
+        let snowActive = !REDUCED;
+        let snowRaf = 0;
+        const snowCanvas = $('#snowCanvas');
+        const snowCtx = snowCanvas ? snowCanvas.getContext('2d') : null;
+        let snowFlakes = [];
+        function resizeSnow() {
+          if (!snowCanvas) return;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          snowCanvas.width = Math.floor(window.innerWidth * dpr);
+          snowCanvas.height = Math.floor(window.innerHeight * dpr);
+          if (snowCtx) snowCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
         }
-        try {
-          applyTheme(localStorage.getItem(THEME_KEY) || 'dark');
-        } catch (e) {
-          applyTheme('dark');
+        function initSnowFlakes() {
+          const count = window.innerWidth < 600 ? 22 : 38;
+          snowFlakes = Array.from({ length: count }, () => ({
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * window.innerHeight,
+            r: 1.2 + Math.random() * 2.4,
+            vy: 0.35 + Math.random() * 0.75,
+            vx: (Math.random() - 0.5) * 0.35,
+            a: 0.22 + Math.random() * 0.45,
+            p: Math.random() * Math.PI * 2
+          }));
         }
-        $('#btnTheme').addEventListener('click', () => {
-          const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-          const next = cur === 'light' ? 'dark' : 'light';
-          applyTheme(next);
-          try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
-        });
+        function tickSnow() {
+          if (!snowActive || !snowCtx || document.hidden) { snowRaf = 0; return; }
+          const w = window.innerWidth, h = window.innerHeight;
+          snowCtx.clearRect(0, 0, w, h);
+          const rgb = getComputedStyle(document.documentElement).getPropertyValue('--snow-rgb').trim() || '245, 250, 247';
+          for (let i = 0; i < snowFlakes.length; i++) {
+            const f = snowFlakes[i];
+            f.p += 0.012;
+            f.y += f.vy;
+            f.x += f.vx + Math.sin(f.p) * 0.28;
+            if (f.y > h + 6) { f.y = -6; f.x = Math.random() * w; }
+            if (f.x > w + 6) f.x = -6;
+            if (f.x < -6) f.x = w + 6;
+            snowCtx.beginPath();
+            snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            snowCtx.fillStyle = `rgba(${rgb}, ${f.a})`;
+            snowCtx.fill();
+          }
+          snowRaf = requestAnimationFrame(tickSnow);
+        }
+        if (snowActive) {
+          document.documentElement.setAttribute('data-snow', 'on');
+          resizeSnow();
+          initSnowFlakes();
+          snowRaf = requestAnimationFrame(tickSnow);
+        } else {
+          document.documentElement.setAttribute('data-snow', 'off');
+        }
+        window.addEventListener('resize', () => { if (snowActive) { resizeSnow(); initSnowFlakes(); } }, { passive: true });
+        document.addEventListener('visibilitychange', () => { if (!document.hidden && snowActive && !snowRaf) snowRaf = requestAnimationFrame(tickSnow); });
 
         const ICON_MAP = {
           'fa-person-running': 'directions_run',
@@ -2683,8 +3159,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
           { key: 'carreras', title: 'Carreras', cats: ['Racing'] }
         ];
         const NEWEST = 8;
-        const FEATURED = ['Steal an Egg', 'Dead Rails', '99 Noches en el Bosque', 'Aimbot Silent & ESP (Rivals)', 'Ride a Pet'];
-        const RECOMMENDED = ['Steal an Egg','Dead Rails','99 Noches en el Bosque','Aimbot Silent & ESP (Rivals)','TSB Hitbox Expander','Hyper Speed Runner','Uma Racing','Infinite Yield'];
+        const FEATURED = ['Wings Fight', 'Steal an Egg', 'Dead Rails', '99 Noches en el Bosque', 'Aimbot Silent & ESP (Rivals)', 'Ride a Pet'];
+        const RECOMMENDED = ['Wings Fight','Steal an Egg','Dead Rails','99 Noches en el Bosque','Aimbot Silent & ESP (Rivals)','TSB Hitbox Expander','Hyper Speed Runner','Uma Racing','Infinite Yield'];
 
         function enrich(s) {
           const m = scriptMeta[s.name] || {};
@@ -2712,42 +3188,47 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
           return `<div class="thumb-fallback${tone ? ' tone-' + tone : ''}"${hidden ? ' style="display:none"' : ''}><span class="ms">${escapeHtml(sym)}</span></div>`;
         }
         const CUSTOM_THUMBS = {
-          'infinite-yield': { a: '#1F4E3F', b: '#82C7B0', accent: '#BEEEDC', title: 'Infinite Yield', sub: ':cmds   fly   noclip' },
-          'superman-universal': { a: '#574400', b: '#EBC735', accent: '#FFE380', title: 'Superman Fly', sub: 'Movimiento universal' },
-          'hitbox-universal': { a: '#2E1B24', b: '#723350', accent: '#FFD8E6', title: 'Hitbox', sub: 'Expander universal' },
-          'aimlok-universal': { a: '#1F4E3F', b: '#82C7B0', accent: '#BEEEDC', title: 'Aimlok', sub: 'Lock universal' },
-          'homellander-fe': { a: '#410006', b: '#9F3C3F', accent: '#FFDAD8', title: 'Homelander FE', sub: 'Script FE' }
+          'infinite-yield': { a: '#123A2B', b: '#6CD4A7', accent: '#C9F6E1', title: 'Infinite Yield', sub: ':cmds   fly   noclip' },
+          'superman-universal': { a: '#4E3907', b: '#F2C14E', accent: '#FFF0BE', title: 'Superman Fly', sub: 'Movimiento universal' },
+          'hitbox-universal': { a: '#5E1520', b: '#F26B78', accent: '#FFE4E6', title: 'Hitbox', sub: 'Expander universal' },
+          'aimlok-universal': { a: '#123A2B', b: '#F2C14E', accent: '#FFF0BE', title: 'Aimlok', sub: 'Lock universal' },
+          'homellander-fe': { a: '#5E1520', b: '#C92737', accent: '#FFE4E6', title: 'Homelander FE', sub: 'Script FE' }
         };
-        function customThumbUri(s) {
+        function customCoverHTML(s) {
           const t = CUSTOM_THUMBS[s.id];
           if (!t) return null;
-          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 432"><rect width="768" height="432" fill="${t.a}"/><rect x="0" y="396" width="768" height="36" fill="${t.b}"/><text x="72" y="210" fill="#FFFFFF" font-family="Roboto,Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1">${t.title}</text><text x="74" y="262" fill="${t.accent}" font-family="Roboto,Arial,sans-serif" font-size="24" font-weight="500">${t.sub}</text></svg>`;
-          return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+          const sym = m3Icon(s.icon);
+          return `<div class="thumb-custom" style="--ct-bg:${t.a};--ct-bar:${t.b};--ct-accent:${t.accent}"><span class="ms thumb-custom-ic">${escapeHtml(sym)}</span><span class="thumb-custom-t">${escapeHtml(t.title)}</span><span class="thumb-custom-s">${escapeHtml(t.sub)}</span></div>`;
         }
-        function thumbUrlOf(s) { return s.thumbUrl || s.iconUrl || customThumbUri(s); }
-        const IMG_EVENTS = `onload="this.parentNode.classList.add('loaded')" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentNode.classList.add('no-img')"`;
+        function thumbUrlOf(s) { return s.thumbUrl || s.iconUrl || null; }
+        const IMG_EVENTS = `onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"`;
         function thumbInner(s) {
           const url = thumbUrlOf(s);
-          if (url) return `<img src="${escapeHtml(url)}" alt="" loading="lazy" decoding="async" ${IMG_EVENTS} />${fallbackHTML(s, true)}`;
+          if (url) return `<img src="${escapeHtml(url)}" alt="" decoding="async" ${IMG_EVENTS} />${fallbackHTML(s, true)}`;
+          const custom = customCoverHTML(s);
+          if (custom) return custom;
           return fallbackHTML(s, false);
         }
         function thumbWrap(s, extra) {
-          const has = !!thumbUrlOf(s);
-          return `<div class="thumb-wrap${has ? '' : ' no-img'}">${thumbInner(s)}${extra || ''}</div>`;
+          return `<div class="thumb-wrap">${thumbInner(s)}${extra || ''}</div>`;
         }
 
-        function cardHTML(s, opts) {
-          const o = opts || {};
+        function cardHTML(s) {
           const isNew = newestIds.has(s.id);
-          const tag = isNew ? `<span class="thumb-tag">Nuevo</span>` : '';
+          const tag = isNew ? `<span class="thumb-tag"><span class="ms fill">featured_seasonal_and_gifts</span>Nuevo</span>` : '';
           const scope = s.placeId ? 'Juego' : 'Universal';
-          return `<button type="button" class="game-card" data-open="${escapeHtml(s.id)}">
-            ${thumbWrap(s, tag)}
-            <div class="card-body">
-              <div class="card-title">${escapeHtml(s.name)}</div>
-              <div class="card-meta"><span>${escapeHtml(catLabel(s.category))}</span><span>·</span><span>${scope}</span></div>
+          return `<article class="game-card">
+            <button type="button" class="card-main" data-open="${escapeHtml(s.id)}">
+              ${thumbWrap(s, tag)}
+              <div class="card-body">
+                <div class="card-title">${escapeHtml(s.name)}</div>
+                <div class="card-meta"><span>${escapeHtml(catLabel(s.category))}</span><span>·</span><span>${scope}</span></div>
+              </div>
+            </button>
+            <div class="card-foot">
+              <button type="button" class="card-qcopy" data-quick-copy="${escapeHtml(s.id)}" aria-label="Copiar script de ${escapeHtml(s.name)}"><span class="ms">content_copy</span><span>Copiar</span></button>
             </div>
-          </button>`;
+          </article>`;
         }
 
         function ytHref(v) {
@@ -2803,7 +3284,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
           return FEATURED.map(n => map[n]).filter(s => s && s.thumbUrl);
         }
         function heroChips(s) {
-          return `<span class="chip">${escapeHtml(catLabel(s.category))}</span>
+          const isNew = newestIds.has(s.id);
+          return `${isNew ? `<span class="chip crimson"><span class="ms fill">featured_seasonal_and_gifts</span> Nuevo</span>` : ''}
+            <span class="chip">${escapeHtml(catLabel(s.category))}</span>
             <span class="chip gold"><span class="ms">key_off</span> Sin key</span>`;
         }
         function heroHTML() {
@@ -2819,7 +3302,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
                 <div class="hero-chips hero-swap" data-h="chips">${heroChips(first)}</div>
                 <div class="hero-actions">
                   <button type="button" class="m3-btn m3-btn-secondary" id="heroCopy"><span class="ms">content_copy</span> Copiar script</button>
-                  <button type="button" class="m3-btn m3-btn-tonal" id="heroOpen"><span class="ms">open_in_new</span> Ver detalles</button>
+                  <button type="button" class="m3-btn m3-btn-filled" id="heroOpen"><span class="ms">open_in_new</span> Ver detalles</button>
                 </div>
               </div>
               <div class="hero-nav">
@@ -2854,11 +3337,18 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
 
         function homeHTML() {
           const nScripts = allScripts.length;
-          let html = `<div class="greet">
-            <div class="avatar"><img src="${LOGO}" alt="Tobby" /></div>
-            <div>
-              <h1 class="h-display">${greeting()}, bienvenido</h1>
-              <p>${nScripts} scripts de Roblox listos para copiar y pegar en tu executor.</p>
+          let html = `<div class="greet-banner">
+            <img class="greet-bg" src="${XMAS_IMG.welcome}" alt="" />
+            <div class="greet-left">
+              <div class="avatar"><img src="${LOGO}" alt="Tobby" /></div>
+              <div>
+                <h1 class="h-display">${greeting()}, ¡felices fiestas!</h1>
+                <p>${nScripts} scripts de Roblox sin key, listos para copiar en un toque.</p>
+              </div>
+            </div>
+            <div class="greet-actions">
+              <button type="button" class="m3-btn m3-btn-secondary m3-btn-sm" data-open="wings-fight"><span class="ms fill">featured_seasonal_and_gifts</span> Nuevo: Wings Fight</button>
+              <button type="button" class="m3-btn m3-btn-outlined m3-btn-sm" data-nav="nuevos"><span class="ms">new_releases</span> Ver nuevos</button>
             </div>
           </div>`;
           html += heroHTML();
@@ -2880,23 +3370,26 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
             </section>`;
             if (idx === 0) {
               html += `<section class="sec">
-                ${secHead('Herramientas')}
-                <div class="m3-list">
-                  <button type="button" class="m3-list-item" data-nav="roblox-clon">
-                    <span class="m3-list-lead"><svg viewBox="0 0 24 24"><use href="#logo-roblox"/></svg></span>
-                    <span class="m3-list-text"><span class="m3-list-title">Roblox Clon</span><span class="m3-list-sub" style="display:block">Cliente modificado · descarga</span></span>
-                    <span class="ms m3-list-trail">chevron_right</span>
-                  </button>
-                  <button type="button" class="m3-list-item" data-nav="ugphone">
-                    <span class="m3-list-lead success"><svg viewBox="0 0 38 42"><use href="#logo-ugphone"/></svg></span>
-                    <span class="m3-list-text"><span class="m3-list-title">UgPhone</span><span class="m3-list-sub" style="display:block">Android en la nube · código tobby1</span></span>
-                    <span class="ms m3-list-trail">chevron_right</span>
-                  </button>
-                  <a class="m3-list-item" href="https://discord.com/invite/VAcR3GpbVU" target="_blank" rel="noopener">
-                    <span class="m3-list-lead discord"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg></span>
-                    <span class="m3-list-text"><span class="m3-list-title">Discord</span><span class="m3-list-sub" style="display:block">Únete a la comunidad</span></span>
-                    <span class="ms m3-list-trail">open_in_new</span>
-                  </a>
+                <div class="festive-panel">
+                  <img class="festive-panel-bg" src="${XMAS_IMG.tools}" alt="" />
+                  ${secHead('Herramientas navideñas')}
+                  <div class="m3-list">
+                    <button type="button" class="m3-list-item" data-nav="roblox-clon">
+                      <span class="m3-list-lead"><svg viewBox="0 0 24 24"><use href="#logo-roblox"/></svg></span>
+                      <span class="m3-list-text"><span class="m3-list-title">Roblox Clon</span><span class="m3-list-sub" style="display:block">Cliente modificado · descarga</span></span>
+                      <span class="ms m3-list-trail">chevron_right</span>
+                    </button>
+                    <button type="button" class="m3-list-item" data-nav="ugphone">
+                      <span class="m3-list-lead success"><svg viewBox="0 0 38 42"><use href="#logo-ugphone"/></svg></span>
+                      <span class="m3-list-text"><span class="m3-list-title">UgPhone</span><span class="m3-list-sub" style="display:block">Android en la nube · código tobby1</span></span>
+                      <span class="ms m3-list-trail">chevron_right</span>
+                    </button>
+                    <a class="m3-list-item" href="https://discord.com/invite/VAcR3GpbVU" target="_blank" rel="noopener">
+                      <span class="m3-list-lead discord"><svg viewBox="0 0 24 24"><use href="#logo-discord"/></svg></span>
+                      <span class="m3-list-text"><span class="m3-list-title">Discord</span><span class="m3-list-sub" style="display:block">Únete a la comunidad</span></span>
+                      <span class="ms m3-list-trail">open_in_new</span>
+                    </a>
+                  </div>
                 </div>
               </section>`;
             }
@@ -2917,7 +3410,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
               </div>
               <div class="m3-list-item">
                 <div class="m3-list-lead secondary">2</div>
-                <div class="m3-list-text"><div class="m3-list-title">Cópialo</div><div class="m3-list-sub">Abre la tarjeta y pulsa Copiar script. El código queda en el portapapeles.</div></div>
+                <div class="m3-list-text"><div class="m3-list-title">Cópialo al instante</div><div class="m3-list-sub">Pulsa Copiar directo en la tarjeta o entra a la ficha para ver el código y abrir el juego.</div></div>
               </div>
               <div class="m3-list-item">
                 <div class="m3-list-lead secondary">3</div>
@@ -3039,14 +3532,18 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
           const f = FILTER_KEYS.find(x => x.key === scriptsFilter) || FILTER_KEYS[0];
           const list = allScripts.slice().reverse().filter(s => (!f.cats || f.cats.includes(s.category)) && matchQuery(s, q));
           const grid = $('#scriptsGrid');
+          const resetBtn = $('#btnResetFilters');
+          if (resetBtn) resetBtn.hidden = !(q || scriptsFilter !== 'all');
+          const filterSuffix = scriptsFilter !== 'all' ? ` en ${f.label}` : '';
           $('#scriptsCountText').textContent = q
-            ? `${list.length} resultado${list.length === 1 ? '' : 's'} para “${$('#searchInput').value.trim()}”`
-            : `${list.length} script${list.length === 1 ? '' : 's'} · toca una tarjeta para copiar el código`;
+            ? `${list.length} resultado${list.length === 1 ? '' : 's'}${filterSuffix} para “${$('#searchInput').value.trim()}”`
+            : `${list.length} script${list.length === 1 ? '' : 's'}${filterSuffix} · copia directo desde cada tarjeta o abre los detalles`;
           grid.innerHTML = list.map(s => cardHTML(s)).join('')
-            || `<div class="empty"><span class="ms">search_off</span>No encontramos scripts con esa búsqueda.<div style="margin-top:14px"><button type="button" class="m3-btn m3-btn-tonal m3-btn-sm" id="btnClearSearch"><span class="ms">restart_alt</span> Limpiar búsqueda</button></div></div>`;
+            || `<div class="empty"><span class="ms">search_off</span>No encontramos scripts con ese filtro.<div style="margin-top:14px"><button type="button" class="m3-btn m3-btn-tonal m3-btn-sm" id="btnClearSearch"><span class="ms">restart_alt</span> Limpiar filtros</button></div></div>`;
           const clr = $('#btnClearSearch');
           if (clr) clr.addEventListener('click', () => { setSearch(''); scriptsFilter = 'all'; renderFilters(); renderScriptsGrid(); });
         }
+        $('#btnResetFilters').addEventListener('click', () => { setSearch(''); scriptsFilter = 'all'; renderFilters(); renderScriptsGrid(); });
 
         function renderVideos() {
           const videos = youtubeVideos.filter(v => v.kind !== 'short');
@@ -3101,6 +3598,16 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
           $('#detailTitle').textContent = s.name;
           $('#detailCat').textContent = catLabel(s.category);
           $('#detailDesc').textContent = s.description || 'Script para ' + s.name + '.';
+          const openRbx = $('#btnOpenRoblox');
+          if (openRbx) {
+            if (s.placeId) {
+              openRbx.href = 'https://www.roblox.com/games/' + encodeURIComponent(String(s.placeId));
+              openRbx.hidden = false;
+            } else {
+              openRbx.hidden = true;
+              openRbx.removeAttribute('href');
+            }
+          }
           const scope = s.placeId ? 'Juego' : 'Universal';
           $('#detailMeta').innerHTML = `
             <div class="dstat"><div class="v"><span class="ms">category</span>${escapeHtml(catLabel(s.category))}</div><div class="l">Categoría</div></div>
@@ -3192,7 +3699,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
           setHash(name === 'home' ? '#/' : '#/' + name);
           showView(name);
           setActiveNav(name);
-          document.title = name === 'home' ? 'Tobby Scripts' : (TITLES[name] || 'Tobby Scripts') + ' · Tobby Scripts';
+          document.title = name === 'home' ? 'Tobby Scripts · Edición Navidad' : (TITLES[name] || 'Tobby Scripts') + ' · Tobby Scripts';
           if (name === 'home') renderHome();
           else if (name === 'scripts') { renderFilters(); renderScriptsGrid(); }
           else if (name === 'nuevos') renderNuevos();
@@ -3219,6 +3726,28 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
         $('#navCount').textContent = allScripts.length;
 
         document.addEventListener('click', (e) => {
+          const qcopy = e.target.closest('[data-quick-copy]');
+          if (qcopy) {
+            e.preventDefault();
+            e.stopPropagation();
+            const id = qcopy.getAttribute('data-quick-copy');
+            const s = allScripts.find(x => x.id === id);
+            if (s) {
+              copyText(s.code, 'Script de ' + s.name + ' copiado');
+              qcopy.classList.add('done');
+              const ic = qcopy.querySelector('.ms');
+              const lb = qcopy.querySelector('span:last-child');
+              if (ic) ic.textContent = 'check';
+              if (lb) lb.textContent = '¡Copiado!';
+              clearTimeout(qcopy._tm);
+              qcopy._tm = setTimeout(() => {
+                qcopy.classList.remove('done');
+                if (ic) ic.textContent = 'content_copy';
+                if (lb) lb.textContent = 'Copiar';
+              }, 1900);
+            }
+            return;
+          }
           const open = e.target.closest('[data-open]');
           if (open) { e.preventDefault(); openScript(open.getAttribute('data-open')); return; }
           const nav = e.target.closest('[data-nav]');
@@ -3429,7 +3958,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tzuanyeuban/TzuanHub/
         }
 
         document.addEventListener('pointerdown', (e) => {
-          const b = e.target.closest('.m3-btn, .m3-icon-btn, .fchip, .m3-seg button, .nav-item, .m3-fab');
+          const b = e.target.closest('.m3-btn, .m3-icon-btn, .fchip, .m3-seg button, .nav-item, .m3-fab, .card-qcopy');
           if (!b || REDUCED) return;
           const r = b.getBoundingClientRect();
           const size = Math.max(r.width, r.height) * 2.1;
