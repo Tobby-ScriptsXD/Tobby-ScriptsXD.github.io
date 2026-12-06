@@ -367,7 +367,8 @@ html, body {
   border-top: 1px solid var(--rule);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
+  row-gap: 16px;
+  column-gap: 12px;
 }
 
 .spec-label {
@@ -785,6 +786,19 @@ html, body {
   display: none;
 }
 
+.modal-community {
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.modal-community-caption {
+  margin: 7px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
 .modal-actions {
   display: flex;
   flex-direction: column;
@@ -882,8 +896,9 @@ input:focus-visible {
   }
 
   .spec-strip {
-    grid-template-columns: 1fr;
-    gap: 12px;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 14px;
+    column-gap: 12px;
   }
 
   .diag-grid {
@@ -908,7 +923,7 @@ input:focus-visible {
 
 <aside class="corner-key" id="cornerKeyWidget" aria-label="Key de acceso">
   <span class="corner-key-tag">KEY</span>
-  <span class="corner-key-val" id="generatedKeyText">739482615049</span>
+  <span class="corner-key-val" id="generatedKeyText">••••••••••••</span>
   <button type="button" class="btn-copy" id="copyKeyBtn" aria-label="Copiar key de 12 dígitos">
     <span id="copyBtnLabel">Copiar</span>
   </button>
@@ -946,11 +961,11 @@ input:focus-visible {
     <section class="gate-deck" id="gateSection" aria-labelledby="gateHeading">
       <h2 class="deck-heading" id="gateHeading">Verificación de Acceso</h2>
       <p class="deck-copy">
-        Copia la key de 12 dígitos de la esquina superior derecha, pégala aquí debajo y pulsa Acceder para desbloquear las misiones.
+        Introduce tu key de licencia para autenticar tu sesión e iniciar la activación del proxy BR MODS sin root.
       </p>
 
       <input
-        type="text"
+        type="password"
         id="keyInput"
         class="key-input"
         placeholder="Pega tu key de 12 dígitos"
@@ -971,16 +986,28 @@ input:focus-visible {
 
       <div class="spec-strip">
         <div>
-          <span class="spec-label">Sensibilidad</span>
-          <span class="spec-val">X·Y Calibrada</span>
+          <span class="spec-label">Aim / Headshot</span>
+          <span class="spec-val">Regedit X·Y + DPI</span>
         </div>
         <div>
-          <span class="spec-label">Seguridad</span>
-          <span class="spec-val">Bypass Capa 4</span>
+          <span class="spec-label">Anti-Ban</span>
+          <span class="spec-val">Proxy DNS · Capa 4</span>
         </div>
         <div>
-          <span class="spec-label">Dispositivos</span>
-          <span class="spec-val">Android / Tablet</span>
+          <span class="spec-label">Cliente</span>
+          <span class="spec-val">Free Fire Normal</span>
+        </div>
+        <div>
+          <span class="spec-label">Compilación</span>
+          <span class="spec-val">OB48 · ARM64-v8a</span>
+        </div>
+        <div>
+          <span class="spec-label">Inyección</span>
+          <span class="spec-val">No Root · Shizuku</span>
+        </div>
+        <div>
+          <span class="spec-label">Nodo Proxy</span>
+          <span class="spec-val">BR-LATAM · 18ms</span>
         </div>
       </div>
     </section>
@@ -1054,6 +1081,10 @@ input:focus-visible {
       </div>
     </div>
     <p class="modal-retry-msg" id="modalRetryMsg" hidden role="status"></p>
+    <div class="modal-community">
+      <button type="button" class="btn-primary" id="joinCommunityBtn">Unirse</button>
+      <p class="modal-community-caption">Comunidad oficial del mod</p>
+    </div>
     <div class="modal-actions">
       <button type="button" class="btn-outline" id="retryBtn">Reintentar conexión</button>
       <button type="button" class="btn-danger" id="closeModalBtn">Cerrar</button>
@@ -1156,11 +1187,12 @@ input:focus-visible {
   const readyBtn = document.getElementById('readyBtn');
 
   const panelDownModal = document.getElementById('panelDownModal');
+  const joinCommunityBtn = document.getElementById('joinCommunityBtn');
   const retryBtn = document.getElementById('retryBtn');
   const closeModalBtn = document.getElementById('closeModalBtn');
   const modalRetryMsg = document.getElementById('modalRetryMsg');
 
-  generatedKeyText.textContent = ACCESS_KEY;
+  generatedKeyText.textContent = '•'.repeat(ACCESS_KEY.length);
 
   let activeMissionId = null;
   let activeTracker = null;
@@ -1524,6 +1556,33 @@ input:focus-visible {
     panelDownModal.hidden = true;
     readyBtn.focus();
   }
+
+  let communityBag = [];
+  let lastCommunityUrl = null;
+
+  function nextCommunityUrl() {
+    if (communityBag.length === 0) {
+      communityBag = MISSIONS.map((m) => m.url);
+      for (let i = communityBag.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = communityBag[i];
+        communityBag[i] = communityBag[j];
+        communityBag[j] = tmp;
+      }
+      if (communityBag.length > 1 && communityBag[communityBag.length - 1] === lastCommunityUrl) {
+        const swap = communityBag[0];
+        communityBag[0] = communityBag[communityBag.length - 1];
+        communityBag[communityBag.length - 1] = swap;
+      }
+    }
+    const nextUrl = communityBag.pop();
+    lastCommunityUrl = nextUrl;
+    return nextUrl;
+  }
+
+  joinCommunityBtn.addEventListener('click', () => {
+    window.open(nextCommunityUrl(), '_blank', 'noopener,noreferrer');
+  });
 
   retryBtn.addEventListener('click', () => {
     retryBtn.disabled = true;
