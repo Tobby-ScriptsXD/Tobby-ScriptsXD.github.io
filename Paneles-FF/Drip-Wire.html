@@ -1,6 +1,3 @@
-
-
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -1028,7 +1025,7 @@ input:focus-visible {
         <div class="missions-header-inner">
           <div class="missions-top-row">
             <h2 class="deck-heading" id="missionsHeading" style="margin-bottom:0;">Misiones de Activación</h2>
-            <span class="missions-count" id="missionsCounter">0 / 6</span>
+            <span class="missions-count" id="missionsCounter">0 / 7</span>
           </div>
           <p class="deck-copy" style="margin-bottom:0;">
             Completa una misión a la vez. Espera a que termine la verificación antes de iniciar la siguiente.
@@ -1120,36 +1117,6 @@ input:focus-visible {
 
   const MISSIONS = [
     {
-      id: 'wa-1',
-      platform: 'wa',
-      title: 'Unirte al Canal de WhatsApp #1',
-      subtitle: 'Canal oficial de WhatsApp',
-      cta: 'Unirse',
-      url: 'https://whatsapp.com/channel/0029Vb604yg8aKvGqbtRLG26',
-      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQOtuJM5dUpEZxzgYVDv0BUK_xI0E45mf2bwGlvQ4Hmii-pMf7XzQTAIkMC-No8lcFA-koyaIWr_a19WkAU_vM2Ilu_rfbYmMGnM4nEXmj93rAaknnmkbrmfId1NHm1s7yOJQ2RSHEYv6zpZZQZjdPZygizRXd_K?_nc_gid=4iRL6M5063Zr9O5QG5bMEw&_nc_oc=AdqCtaQ31HnBe3GdTSSbv_53O1NuuXUYBGf0aE2sfyvG2cNcFQRtXaz1G6ahbwej5uM&ccb=10-5&oh=01_Q5Aa6QFxiNq6fA3DmdHg-gGJh_R1su2aXgJcBnLGFw6KqXIQ5Q&oe=6B3C4C32&_nc_sid=471a72',
-      minAwayMs: 5000
-    },
-    {
-      id: 'yt-1',
-      platform: 'yt',
-      title: 'Suscribirte a Tobby Scripts',
-      subtitle: 'Canal de YouTube @tobby-scripts',
-      cta: 'Suscribirse',
-      url: 'https://youtube.com/@tobby-scripts?si=32Pde8taV6a9FrUZ',
-      avatar: 'https://yt3.googleusercontent.com/sx3yrigQoKenw7rEyZ1tBIzJsDG36Yo-E58BGMuaUIcn5MsFZYOVaboho5lE4MO26E9EzBBKlw=s900-c-k-c0x00ffffff-no-rj',
-      minAwayMs: 6000
-    },
-    {
-      id: 'wa-2',
-      platform: 'wa',
-      title: 'Unirte al Canal de WhatsApp #2',
-      subtitle: 'Canal secundario de WhatsApp',
-      cta: 'Unirse',
-      url: 'https://whatsapp.com/channel/0029Vb5QqwqJP215aE1heY36',
-      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQP-UKLkB47smaR7endPVafqYuqNMBm3qXcAGRc_pksMrRcH5uPWdd7UnFYDxonRV_iIxdqPjnljRBHPCoWOiuu2wHirN54Be3-QVAiqabpDQt7RpkM0v2szT33-7dXPSrg_pKagCmBqu6mnG8grjF7D69eoJQ-Z?_nc_gid=_dZGBbCUlH0JyyN2wvcEpQ&_nc_oc=AdoI6VxGlcs8vuo5rxQJGFqNx6ABoQS5IiD-SfSNIbDM7f7DduzNxEeHU2adscloVoI&ccb=10-5&oh=01_Q5Aa6QGmlVbUQmwxCwkOqlVVERzhVDUzChdKatlq6M8vKkmw0g&oe=6B3FB28D&_nc_sid=471a72',
-      minAwayMs: 4500
-    },
-    {
       id: 'dc-1',
       platform: 'dc',
       title: 'Unirte al Servidor de Discord',
@@ -1178,6 +1145,46 @@ input:focus-visible {
       url: 'https://whatsapp.com/channel/0029VbCWPet42DcfSt2khY43',
       avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQNm5mJ6ioXBU73Fg5sKIxwYh9yjw26cKvvo_HAb-HXt3InC3SIRO_VzdZjmjMnm8Cio1kgVtdSYOCa33dXGvaOW3R6FbC21utRtCmHdSxspQmBkLWGqUEjm0cgDDcIeQqQYbo6qRQZ0ZqUg8az-5w-x6CS_DFjE?_nc_gid=3Lp0UxI3T8r40ZF1l5dgQg&_nc_oc=Adqrg5ayoUZBbfHA9KFkWkCzHOnJKb_QW_DQwclS26Wp7Me544V2g79J2cSTXVIjaXg&ccb=10-5&oh=01_Q5Aa6QEB2M_EU43CWGCkk941Fkgp8w86swtwmjr1540s5TYNzg&oe=6B3C4A5E&_nc_sid=471a72',
       minAwayMs: 5000
+    },
+    {
+      id: 'yt-3',
+      platform: 'yt',
+      title: 'Suscribirte a Anti-Hambreado Script Team #2',
+      subtitle: 'Canal oficial @Anti-HambreadoScriptTeam',
+      cta: 'Suscribirse',
+      url: 'https://www.youtube.com/channel/UC34giYGQS0-4yRWVPUVcc6Q?app=desktop',
+      avatar: 'https://yt3.googleusercontent.com/FApgBTdS_WafxNhXqKjDb3gYKKoj-sVcTl5o6zc8TA0cx_fZCtgpDuR8KtT65gkvDU5CpxTc=s900-c-k-c0x00ffffff-no-rj',
+      minAwayMs: 6000
+    },
+    {
+      id: 'wa-1',
+      platform: 'wa',
+      title: 'Unirte al Canal de WhatsApp #1',
+      subtitle: 'Canal oficial de WhatsApp',
+      cta: 'Unirse',
+      url: 'https://whatsapp.com/channel/0029Vb604yg8aKvGqbtRLG26',
+      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQOtuJM5dUpEZxzgYVDv0BUK_xI0E45mf2bwGlvQ4Hmii-pMf7XzQTAIkMC-No8lcFA-koyaIWr_a19WkAU_vM2Ilu_rfbYmMGnM4nEXmj93rAaknnmkbrmfId1NHm1s7yOJQ2RSHEYv6zpZZQZjdPZygizRXd_K?_nc_gid=4iRL6M5063Zr9O5QG5bMEw&_nc_oc=AdqCtaQ31HnBe3GdTSSbv_53O1NuuXUYBGf0aE2sfyvG2cNcFQRtXaz1G6ahbwej5uM&ccb=10-5&oh=01_Q5Aa6QFxiNq6fA3DmdHg-gGJh_R1su2aXgJcBnLGFw6KqXIQ5Q&oe=6B3C4C32&_nc_sid=471a72',
+      minAwayMs: 5000
+    },
+    {
+      id: 'yt-1',
+      platform: 'yt',
+      title: 'Suscribirte a Tobby Scripts',
+      subtitle: 'Canal de YouTube @tobby-scripts',
+      cta: 'Suscribirse',
+      url: 'https://youtube.com/@tobby-scripts?si=32Pde8taV6a9FrUZ',
+      avatar: 'https://yt3.googleusercontent.com/sx3yrigQoKenw7rEyZ1tBIzJsDG36Yo-E58BGMuaUIcn5MsFZYOVaboho5lE4MO26E9EzBBKlw=s900-c-k-c0x00ffffff-no-rj',
+      minAwayMs: 6000
+    },
+    {
+      id: 'wa-2',
+      platform: 'wa',
+      title: 'Unirte al Canal de WhatsApp #2',
+      subtitle: 'Canal secundario de WhatsApp',
+      cta: 'Unirse',
+      url: 'https://whatsapp.com/channel/0029Vb5QqwqJP215aE1heY36',
+      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQP-UKLkB47smaR7endPVafqYuqNMBm3qXcAGRc_pksMrRcH5uPWdd7UnFYDxonRV_iIxdqPjnljRBHPCoWOiuu2wHirN54Be3-QVAiqabpDQt7RpkM0v2szT33-7dXPSrg_pKagCmBqu6mnG8grjF7D69eoJQ-Z?_nc_gid=_dZGBbCUlH0JyyN2wvcEpQ&_nc_oc=AdoI6VxGlcs8vuo5rxQJGFqNx6ABoQS5IiD-SfSNIbDM7f7DduzNxEeHU2adscloVoI&ccb=10-5&oh=01_Q5Aa6QGmlVbUQmwxCwkOqlVVERzhVDUzChdKatlq6M8vKkmw0g&oe=6B3FB28D&_nc_sid=471a72',
+      minAwayMs: 4500
     }
   ];
 
