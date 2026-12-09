@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>CUBAN PROXY · NO ROOT</title>
+<meta name="theme-color" content="#050A1A" />
+<link rel="icon" href="https://files.catbox.moe/8dvnac.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --bg: #050A1A;
+  --deck: #0A1226;
+  --inset: #0F1A33;
+  --hover: #152342;
+  --rule: #1B2C52;
+  --rule-strong: #2A4378;
+  --ink: #FFFFFF;
+  --ink-muted: #A9B9DC;
+  --amber: #2F7BFF;
+  --amber-hover: #5C97FF;
+  --amber-ink: #FFFFFF;
+  --red: #FF2E43;
+  --crimson: #EF4444;
+  --crimson-hover: #DC2626;
+  --emerald: #22C55E;
+  --emerald-hover: #34D399;
+  --font-monument: 'Anton', Impact, sans-serif;
+  --font-tactical: 'Chakra Petch', sans-serif;
+  --font-body: 'Barlow', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(47, 123, 255, 0.32);
+  color: #FFFFFF;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--amber);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #030712;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  touch-action: manipulation;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 600px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(32px + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 601px) {
+  .app-shell {
+    border-left: 1px solid var(--rule);
+    border-right: 1px solid var(--rule);
+  }
+}
+
+.corner-key {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 40;
+  max-width: calc(100vw - 24px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 8px 12px;
+  background: rgba(10, 18, 38, 0.96);
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  backdrop-filter: blur(8px);
+  transition: opacity 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+}
+
+.corner-key.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-8px);
+}
+
+.corner-key-tag {
+  font-family: var(--font-tactical);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.corner-key-val {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 2px;
+  border: 1px solid var(--amber);
+  background: transparent;
+  color: var(--amber);
+  font-family: var(--font-tactical);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.btn-copy:hover {
+  background: var(--amber);
+  color: var(--amber-ink);
+}
+
+.btn-copy.is-copied {
+  border-color: var(--emerald);
+  background: var(--emerald);
+  color: #041A0B;
+}
+
+.hero-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 290px;
+  background: #040817;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 74px 20px 20px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.hero-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  opacity: 0.78;
+  filter: contrast(1.06) saturate(1.08);
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 10, 26, 0.6) 0%, rgba(20, 30, 90, 0.34) 38%, rgba(5, 10, 26, 0.97) 100%), linear-gradient(90deg, rgba(255, 46, 67, 0.16) 0%, transparent 55%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.brand-logo {
+  width: 68px;
+  height: 68px;
+  aspect-ratio: 1 / 1;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 2px solid var(--amber);
+  box-shadow: 0 0 0 2px var(--red);
+  background: var(--deck);
+  flex-shrink: 0;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-monument);
+  font-size: clamp(2.15rem, 7.5vw, 3.1rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.hero-title-accent {
+  display: block;
+  color: var(--red);
+}
+
+.telemetry-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 20px;
+  background: var(--deck);
+  border-bottom: 2px solid var(--red);
+  font-family: var(--font-tactical);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.telemetry-accent {
+  color: var(--red);
+}
+
+.main-deck {
+  flex: 1;
+  padding: 24px 20px 16px;
+}
+
+.gate-deck[hidden],
+.missions-deck[hidden] {
+  display: none;
+}
+
+.deck-heading {
+  margin: 0 0 8px;
+  font-family: var(--font-tactical);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.deck-copy {
+  margin: 0 0 20px;
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+.key-input {
+  width: 100%;
+  height: 54px;
+  padding: 0 16px;
+  border-radius: 2px;
+  border: 1px solid var(--rule-strong);
+  background: var(--inset);
+  color: var(--ink);
+  caret-color: var(--amber);
+  font-family: var(--font-mono);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 12px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.key-input::placeholder {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: normal;
+  color: #7F8FB5;
+}
+
+.key-input:focus {
+  outline: none;
+  border-color: var(--amber);
+  box-shadow: 0 0 0 2px rgba(47, 123, 255, 0.3);
+}
+
+.key-input.is-error {
+  border-color: var(--crimson);
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
+  animation: shake 0.34s ease;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 2px;
+  background: var(--amber);
+  color: var(--amber-ink);
+  font-family: var(--font-tactical);
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  cursor: pointer;
+  transition: background-color 0.14s ease, transform 0.1s ease, opacity 0.14s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--amber-hover);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.gate-error {
+  margin: 12px 0 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #FCA5A5;
+}
+
+.gate-error[hidden] {
+  display: none;
+}
+
+.spec-strip {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 2px solid var(--red);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 16px;
+  column-gap: 12px;
+}
+
+.spec-label {
+  display: block;
+  font-family: var(--font-tactical);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 2px;
+}
+
+.spec-val {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.missions-deck {
+  animation: fadeSlide 0.3s var(--ease-out) both;
+}
+
+.missions-header {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  min-height: 156px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px 18px 16px;
+  background: var(--deck);
+  border: 1px solid var(--rule);
+  border-bottom: none;
+  overflow: hidden;
+}
+
+.missions-banner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  pointer-events: none;
+}
+
+.missions-banner-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 18, 38, 0.48) 0%, rgba(10, 18, 38, 0.97) 100%);
+  pointer-events: none;
+}
+
+.missions-header-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.missions-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.missions-top-row .deck-heading {
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.missions-count {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.missions-count.is-done {
+  color: var(--emerald);
+}
+
+.global-bar-track {
+  width: 100%;
+  height: 3px;
+  background: var(--rule);
+  margin-top: 12px;
+}
+
+.global-bar-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--amber);
+  transition: width 0.3s var(--ease-out), background-color 0.2s ease;
+}
+
+.global-bar-fill.is-done {
+  background: var(--emerald);
+}
+
+.mission-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: var(--deck);
+}
+
+.mission-row {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--rule);
+  transition: background-color 0.14s ease, opacity 0.18s ease;
+}
+
+.mission-row:last-child {
+  border-bottom: none;
+}
+
+.mission-row.is-done {
+  background: rgba(34, 197, 94, 0.05);
+}
+
+.mission-row.is-failed {
+  background: rgba(239, 68, 68, 0.06);
+}
+
+.mission-row.is-locked {
+  opacity: 0.52;
+}
+
+.mission-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.mission-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.mission-avatar {
+  width: 48px;
+  height: 48px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 1px solid var(--rule-strong);
+  background: var(--inset);
+  flex-shrink: 0;
+  display: block;
+}
+
+.mission-meta {
+  min-width: 0;
+}
+
+.mission-title {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.mission-sub {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.btn-task {
+  flex-shrink: 0;
+  min-width: 118px;
+  height: 46px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 2px;
+  border: 1px solid var(--amber);
+  background: transparent;
+  color: var(--amber);
+  font-family: var(--font-tactical);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.btn-task:hover:not(:disabled) {
+  background: var(--amber);
+  color: var(--amber-ink);
+}
+
+.btn-task:disabled {
+  cursor: default;
+}
+
+.btn-task.is-verifying {
+  border-color: var(--amber);
+  background: rgba(47, 123, 255, 0.16);
+  color: var(--amber);
+}
+
+.btn-task.is-locked {
+  border-color: var(--rule-strong);
+  background: var(--inset);
+  color: var(--ink-muted);
+}
+
+.btn-task.is-done {
+  border-color: var(--emerald);
+  background: rgba(34, 197, 94, 0.14);
+  color: var(--emerald);
+}
+
+.btn-task.is-retry {
+  border-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.12);
+  color: #FCA5A5;
+}
+
+.btn-task.is-retry:hover:not(:disabled) {
+  background: var(--crimson);
+  color: #FFFFFF;
+}
+
+.mission-sim {
+  margin-top: 12px;
+}
+
+.mission-sim[hidden] {
+  display: none;
+}
+
+.mission-sim-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+
+.mission-sim-timer {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.mission-sim-track {
+  width: 100%;
+  height: 3px;
+  background: var(--rule);
+}
+
+.mission-sim-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--amber);
+  transition: width 0.25s linear;
+}
+
+.mission-sim-msg--error {
+  color: #FCA5A5;
+  font-weight: 600;
+}
+
+.mission-sim-fill--error {
+  background: var(--crimson);
+}
+
+.missions-actions {
+  margin-top: 16px;
+}
+
+.btn-ready {
+  background: var(--emerald);
+  color: #041A0B;
+}
+
+.btn-ready:hover:not(:disabled) {
+  background: var(--emerald-hover);
+}
+
+.btn-ready[hidden] {
+  display: none;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(3, 7, 18, 0.86);
+  backdrop-filter: blur(6px);
+}
+
+.modal-overlay[hidden] {
+  display: none;
+}
+
+.modal-box {
+  width: 100%;
+  max-width: 470px;
+  background: var(--deck);
+  border: 1px solid var(--rule-strong);
+  border-top: 3px solid var(--crimson);
+  border-radius: 0;
+  padding: 24px 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+  animation: fadeSlide 0.24s var(--ease-out) both;
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.modal-alert-svg {
+  color: var(--crimson);
+  flex-shrink: 0;
+}
+
+.modal-title {
+  margin: 0;
+  font-family: var(--font-monument);
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.modal-desc {
+  margin: 0 0 18px;
+  font-size: 15px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.diag-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--rule);
+  background: var(--inset);
+  margin-bottom: 18px;
+}
+
+.diag-cell {
+  padding: 11px 12px;
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.diag-cell:nth-child(2n) {
+  border-right: none;
+}
+
+.diag-cell:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+.diag-label {
+  display: block;
+  font-family: var(--font-tactical);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+
+.diag-val {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.diag-val--down {
+  color: #FCA5A5;
+}
+
+.modal-retry-msg {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #FCA5A5;
+}
+
+.modal-retry-msg[hidden] {
+  display: none;
+}
+
+.modal-community {
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.modal-community-caption {
+  margin: 7px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-outline {
+  width: 100%;
+  height: 48px;
+  border-radius: 2px;
+  border: 1px solid var(--rule-strong);
+  background: var(--inset);
+  color: var(--ink);
+  font-family: var(--font-tactical);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: var(--hover);
+  border-color: var(--ink-muted);
+}
+
+.btn-outline:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  width: 100%;
+  height: 48px;
+  border-radius: 2px;
+  border: none;
+  background: var(--crimson);
+  color: #FFFFFF;
+  font-family: var(--font-tactical);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.14s ease;
+}
+
+.btn-danger:hover {
+  background: var(--crimson-hover);
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.spin {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 520px) {
+  .mission-main {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .btn-task {
+    width: 100%;
+  }
+
+  .spec-strip {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 14px;
+    column-gap: 12px;
+  }
+
+  .diag-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diag-cell {
+    border-right: none;
+  }
+
+  .diag-cell:nth-last-child(-n+2) {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .diag-cell:last-child {
+    border-bottom: none;
+  }
+}
+</style>
+</head>
+<body>
+
+<aside class="corner-key" id="cornerKeyWidget" aria-label="Key de acceso">
+  <span class="corner-key-tag">KEY</span>
+  <span class="corner-key-val" id="generatedKeyText">••••••••••••</span>
+  <button type="button" class="btn-copy" id="copyKeyBtn" aria-label="Copiar key">
+    <span id="copyBtnLabel">Copiar</span>
+  </button>
+</aside>
+
+<div class="app-shell">
+  <header class="hero-stage">
+    <img
+      class="hero-art"
+      src="https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202611/53c120cc950c9ead6beb2f5f6d8aadff.jpg"
+      alt="Free Fire Banner"
+      onerror="this.style.display='none'"
+    />
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <img
+        class="brand-logo"
+        src="https://files.catbox.moe/8dvnac.png"
+        alt="Logo Cuban Proxy"
+      />
+      <h1 class="hero-title">
+        CUBAN
+        <span class="hero-title-accent">PROXY</span>
+      </h1>
+    </div>
+  </header>
+
+  <div class="telemetry-strip">
+    <span>FREE FIRE OB48</span>
+    <span class="telemetry-accent">NO ROOT</span>
+    <span>CUBAN PROXY v1</span>
+  </div>
+
+  <main class="main-deck">
+    <section class="gate-deck" id="gateSection" aria-labelledby="gateHeading">
+      <h2 class="deck-heading" id="gateHeading">Verificación de Acceso</h2>
+      <p class="deck-copy">
+        Introduce tu key de licencia para autenticar tu sesión e iniciar la activación de Cuban Proxy sin root.
+      </p>
+
+      <input
+        type="password"
+        id="keyInput"
+        class="key-input"
+        placeholder="Pega tu key (CUBAN-...)"
+        autocomplete="off"
+        spellcheck="false"
+        inputmode="text"
+        maxlength="20"
+        aria-label="Key de acceso"
+      />
+      <button type="button" class="btn-primary" id="accessBtn">
+        <span>Acceder</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+      <p class="gate-error" id="gateError" hidden role="alert"></p>
+
+      <div class="spec-strip">
+        <div>
+          <span class="spec-label">Aim / Headshot</span>
+          <span class="spec-val">Regedit X·Y + DPI</span>
+        </div>
+        <div>
+          <span class="spec-label">Anti-Ban</span>
+          <span class="spec-val">Proxy DNS · Capa 4</span>
+        </div>
+        <div>
+          <span class="spec-label">Cliente</span>
+          <span class="spec-val">Free Fire Normal</span>
+        </div>
+        <div>
+          <span class="spec-label">Compilación</span>
+          <span class="spec-val">OB48 · ARM64-v8a</span>
+        </div>
+        <div>
+          <span class="spec-label">Inyección</span>
+          <span class="spec-val">No Root · Shizuku</span>
+        </div>
+        <div>
+          <span class="spec-label">Nodo Proxy</span>
+          <span class="spec-val">CU-LATAM · 22ms</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="missions-deck" id="missionsSection" hidden aria-labelledby="missionsHeading">
+      <div class="missions-header">
+        <img
+          class="missions-banner"
+          src="https://wallpaperaccess.com/full/6381105.jpg"
+          alt="Free Fire Misiones"
+          onerror="this.style.display='none'"
+        />
+        <div class="missions-banner-fade" aria-hidden="true"></div>
+        <div class="missions-header-inner">
+          <div class="missions-top-row">
+            <h2 class="deck-heading" id="missionsHeading" style="margin-bottom:0;">Misiones de Activación</h2>
+            <span class="missions-count" id="missionsCounter">0 / 7</span>
+          </div>
+          <p class="deck-copy" style="margin-bottom:0;">
+            Completa una misión a la vez. Espera a que termine la verificación antes de iniciar la siguiente.
+          </p>
+          <div class="global-bar-track" aria-hidden="true">
+            <div class="global-bar-fill" id="globalProgressFill"></div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="mission-list" id="missionList"></ul>
+
+      <div class="missions-actions">
+        <button type="button" class="btn-primary btn-ready" id="readyBtn" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span>Listo</span>
+        </button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal-overlay" id="panelDownModal" hidden role="dialog" aria-modal="true" aria-labelledby="downTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <svg class="modal-alert-svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+        <line x1="12" y1="9" x2="12" y2="13"></line>
+        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+      </svg>
+      <h2 class="modal-title" id="downTitle">Panel Down!</h2>
+    </div>
+    <p class="modal-desc">
+      El panel <strong>CUBAN PROXY</strong> se encuentra actualmente en mantenimiento de emergencia debido a saturación en los nodos proxy y actualización del parche anti-ban de Free Fire OB48. El acceso permanece suspendido temporalmente.
+    </p>
+    <div class="diag-grid">
+      <div class="diag-cell">
+        <span class="diag-label">Estado</span>
+        <span class="diag-val diag-val--down">EN MANTENIMIENTO</span>
+      </div>
+      <div class="diag-cell">
+        <span class="diag-label">Código</span>
+        <span class="diag-val">ERR_CUBAN_503</span>
+      </div>
+      <div class="diag-cell">
+        <span class="diag-label">Servidor</span>
+        <span class="diag-val">CU-PROXY-01</span>
+      </div>
+      <div class="diag-cell">
+        <span class="diag-label">Disponibilidad</span>
+        <span class="diag-val">PENDIENTE</span>
+      </div>
+    </div>
+    <p class="modal-retry-msg" id="modalRetryMsg" hidden role="status"></p>
+    <div class="modal-community">
+      <button type="button" class="btn-primary" id="joinCommunityBtn">Unirse</button>
+      <p class="modal-community-caption">Comunidad oficial del mod</p>
+    </div>
+    <div class="modal-actions">
+      <button type="button" class="btn-outline" id="retryBtn">Reintentar conexión</button>
+      <button type="button" class="btn-danger" id="closeModalBtn">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const ACCESS_KEY = 'CUBAN-167920';
+
+  const FALLBACK_LOGOS = {
+    wa: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/240px-WhatsApp.svg.png',
+    yt: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/240px-YouTube_full-color_icon_%282017%29.svg.png',
+    dc: 'https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png'
+  };
+
+  const MISSIONS = [
+    {
+      id: 'dc-1',
+      platform: 'dc',
+      title: 'Unirte al Servidor de Discord',
+      subtitle: 'Rip CampioneScript · A.H.S.T.',
+      cta: 'Unirse',
+      url: 'https://discord.gg/rTGF5xhe3h',
+      avatar: 'https://cdn.discordapp.com/icons/1397997701664080084/a_d3df0871054065efce2425f2a14dfd08.png?size=256',
+      minAwayMs: 6500
+    },
+    {
+      id: 'yt-2',
+      platform: 'yt',
+      title: 'Suscribirte a Anti-Hambreado Script Team',
+      subtitle: 'Canal oficial @Anti-HambreadoScript-Team',
+      cta: 'Suscribirse',
+      url: 'https://www.youtube.com/@Anti-HambreadoScript-Team',
+      avatar: 'https://yt3.googleusercontent.com/tTbm5QpraLOFVi2pl1y88Dsral8ln52QCMom28eo3svODsG-g8b7q0nC-5glREQ9JWWX7HFsJg=s900-c-k-c0x00ffffff-no-rj',
+      minAwayMs: 6000
+    },
+    {
+      id: 'wa-3',
+      platform: 'wa',
+      title: 'Unirte al Canal de WhatsApp #3',
+      subtitle: 'Canal de respaldo en WhatsApp',
+      cta: 'Unirse',
+      url: 'https://whatsapp.com/channel/0029VbCWPet42DcfSt2khY43',
+      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQNm5mJ6ioXBU73Fg5sKIxwYh9yjw26cKvvo_HAb-HXt3InC3SIRO_VzdZjmjMnm8Cio1kgVtdSYOCa33dXGvaOW3R6FbC21utRtCmHdSxspQmBkLWGqUEjm0cgDDcIeQqQYbo6qRQZ0ZqUg8az-5w-x6CS_DFjE?_nc_gid=3Lp0UxI3T8r40ZF1l5dgQg&_nc_oc=Adqrg5ayoUZBbfHA9KFkWkCzHOnJKb_QW_DQwclS26Wp7Me544V2g79J2cSTXVIjaXg&ccb=10-5&oh=01_Q5Aa6QEB2M_EU43CWGCkk941Fkgp8w86swtwmjr1540s5TYNzg&oe=6B3C4A5E&_nc_sid=471a72',
+      minAwayMs: 5000
+    },
+    {
+      id: 'yt-3',
+      platform: 'yt',
+      title: 'Suscribirte a Anti-Hambreado Script Team #2',
+      subtitle: 'Canal oficial @Anti-HambreadoScriptTeam',
+      cta: 'Suscribirse',
+      url: 'https://www.youtube.com/channel/UC34giYGQS0-4yRWVPUVcc6Q?app=desktop',
+      avatar: 'https://yt3.googleusercontent.com/FApgBTdS_WafxNhXqKjDb3gYKKoj-sVcTl5o6zc8TA0cx_fZCtgpDuR8KtT65gkvDU5CpxTc=s900-c-k-c0x00ffffff-no-rj',
+      minAwayMs: 6000
+    },
+    {
+      id: 'wa-1',
+      platform: 'wa',
+      title: 'Unirte al Canal de WhatsApp #1',
+      subtitle: 'Canal oficial de WhatsApp',
+      cta: 'Unirse',
+      url: 'https://whatsapp.com/channel/0029Vb604yg8aKvGqbtRLG26',
+      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQOtuJM5dUpEZxzgYVDv0BUK_xI0E45mf2bwGlvQ4Hmii-pMf7XzQTAIkMC-No8lcFA-koyaIWr_a19WkAU_vM2Ilu_rfbYmMGnM4nEXmj93rAaknnmkbrmfId1NHm1s7yOJQ2RSHEYv6zpZZQZjdPZygizRXd_K?_nc_gid=4iRL6M5063Zr9O5QG5bMEw&_nc_oc=AdqCtaQ31HnBe3GdTSSbv_53O1NuuXUYBGf0aE2sfyvG2cNcFQRtXaz1G6ahbwej5uM&ccb=10-5&oh=01_Q5Aa6QFxiNq6fA3DmdHg-gGJh_R1su2aXgJcBnLGFw6KqXIQ5Q&oe=6B3C4C32&_nc_sid=471a72',
+      minAwayMs: 5000
+    },
+    {
+      id: 'yt-1',
+      platform: 'yt',
+      title: 'Suscribirte a Tobby Scripts',
+      subtitle: 'Canal de YouTube @tobby-scripts',
+      cta: 'Suscribirse',
+      url: 'https://youtube.com/@tobby-scripts?si=32Pde8taV6a9FrUZ',
+      avatar: 'https://yt3.googleusercontent.com/sx3yrigQoKenw7rEyZ1tBIzJsDG36Yo-E58BGMuaUIcn5MsFZYOVaboho5lE4MO26E9EzBBKlw=s900-c-k-c0x00ffffff-no-rj',
+      minAwayMs: 6000
+    },
+    {
+      id: 'wa-2',
+      platform: 'wa',
+      title: 'Unirte al Canal de WhatsApp #2',
+      subtitle: 'Canal secundario de WhatsApp',
+      cta: 'Unirse',
+      url: 'https://whatsapp.com/channel/0029Vb5QqwqJP215aE1heY36',
+      avatar: 'https://mmg.whatsapp.net/m1/v/t24/AQP-UKLkB47smaR7endPVafqYuqNMBm3qXcAGRc_pksMrRcH5uPWdd7UnFYDxonRV_iIxdqPjnljRBHPCoWOiuu2wHirN54Be3-QVAiqabpDQt7RpkM0v2szT33-7dXPSrg_pKagCmBqu6mnG8grjF7D69eoJQ-Z?_nc_gid=_dZGBbCUlH0JyyN2wvcEpQ&_nc_oc=AdoI6VxGlcs8vuo5rxQJGFqNx6ABoQS5IiD-SfSNIbDM7f7DduzNxEeHU2adscloVoI&ccb=10-5&oh=01_Q5Aa6QGmlVbUQmwxCwkOqlVVERzhVDUzChdKatlq6M8vKkmw0g&oe=6B3FB28D&_nc_sid=471a72',
+      minAwayMs: 4500
+    }
+  ];
+
+  const ICONS = {
+    check: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>',
+    spinner: '<svg class="spin" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></svg>'
+  };
+
+  const cornerKeyWidget = document.getElementById('cornerKeyWidget');
+  const generatedKeyText = document.getElementById('generatedKeyText');
+  const copyKeyBtn = document.getElementById('copyKeyBtn');
+  const copyBtnLabel = document.getElementById('copyBtnLabel');
+
+  const gateSection = document.getElementById('gateSection');
+  const keyInput = document.getElementById('keyInput');
+  const accessBtn = document.getElementById('accessBtn');
+  const gateError = document.getElementById('gateError');
+
+  const missionsSection = document.getElementById('missionsSection');
+  const missionList = document.getElementById('missionList');
+  const missionsCounter = document.getElementById('missionsCounter');
+  const globalProgressFill = document.getElementById('globalProgressFill');
+  const readyBtn = document.getElementById('readyBtn');
+
+  const panelDownModal = document.getElementById('panelDownModal');
+  const joinCommunityBtn = document.getElementById('joinCommunityBtn');
+  const retryBtn = document.getElementById('retryBtn');
+  const closeModalBtn = document.getElementById('closeModalBtn');
+  const modalRetryMsg = document.getElementById('modalRetryMsg');
+
+  generatedKeyText.textContent = '•'.repeat(ACCESS_KEY.length);
+
+  let activeMissionId = null;
+  let activeTracker = null;
+  const state = {};
+  MISSIONS.forEach((m) => {
+    state[m.id] = { status: 'pending', failed: false };
+  });
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+    }
+    return fallbackCopy(text);
+  }
+
+  function fallbackCopy(text) {
+    return new Promise((resolve) => {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      try {
+        document.execCommand('copy');
+      } catch (_) {}
+      document.body.removeChild(area);
+      resolve();
+    });
+  }
+
+  let copyResetTimer = null;
+  copyKeyBtn.addEventListener('click', () => {
+    copyText(ACCESS_KEY).then(() => {
+      copyKeyBtn.classList.add('is-copied');
+      copyBtnLabel.textContent = 'Copiada';
+      clearTimeout(copyResetTimer);
+      copyResetTimer = setTimeout(() => {
+        copyKeyBtn.classList.remove('is-copied');
+        copyBtnLabel.textContent = 'Copiar';
+      }, 2000);
+    });
+  });
+
+  function validateKey() {
+    const cleaned = keyInput.value.replace(/[\s-]+/g, '').toUpperCase();
+    keyInput.classList.remove('is-error');
+    gateError.hidden = true;
+
+    if (cleaned !== ACCESS_KEY.replace('-', '')) {
+      void keyInput.offsetWidth;
+      keyInput.classList.add('is-error');
+      gateError.textContent = 'Key incorrecta. Copia tu key desde la esquina superior derecha.';
+      gateError.hidden = false;
+      keyInput.focus();
+      return;
+    }
+
+    accessBtn.disabled = true;
+    accessBtn.innerHTML = ICONS.spinner + '<span>Validando key...</span>';
+
+    setTimeout(() => {
+      gateSection.hidden = true;
+      cornerKeyWidget.classList.add('is-hidden');
+      missionsSection.hidden = false;
+      renderMissions();
+    }, 520);
+  }
+
+  accessBtn.addEventListener('click', validateKey);
+  keyInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      validateKey();
+    }
+  });
+  keyInput.addEventListener('input', () => {
+    if (keyInput.classList.contains('is-error')) {
+      keyInput.classList.remove('is-error');
+      gateError.hidden = true;
+    }
+  });
+
+  function renderMissions() {
+    missionList.innerHTML = '';
+    MISSIONS.forEach((m) => {
+      const li = document.createElement('li');
+      li.className = 'mission-row';
+      li.id = 'row-' + m.id;
+      li.innerHTML =
+        '<div class="mission-main">' +
+          '<div class="mission-left">' +
+            '<img class="mission-avatar" src="' + m.avatar + '" alt="' + m.title + '" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'' + FALLBACK_LOGOS[m.platform] + '\';" />' +
+            '<div class="mission-meta">' +
+              '<div class="mission-title">' + m.title + '</div>' +
+              '<div class="mission-sub">' +
+                '<span>' + m.subtitle + '</span>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<button type="button" class="btn-task" id="btn-' + m.id + '">' +
+            '<span>' + m.cta + '</span>' +
+          '</button>' +
+        '</div>' +
+        '<div class="mission-sim" id="sim-' + m.id + '" hidden>' +
+          '<div class="mission-sim-row">' +
+            '<span id="msg-' + m.id + '">Detectando apertura del enlace...</span>' +
+            '<span class="mission-sim-timer" id="timer-' + m.id + '">0%</span>' +
+          '</div>' +
+          '<div class="mission-sim-track"><div class="mission-sim-fill" id="fill-' + m.id + '"></div></div>' +
+        '</div>';
+
+      missionList.appendChild(li);
+      document.getElementById('btn-' + m.id).addEventListener('click', () => startMission(m));
+    });
+    updateProgress();
+  }
+
+  function syncMissionLocks() {
+    MISSIONS.forEach((m) => {
+      const entry = state[m.id];
+      if (entry.status !== 'pending') return;
+
+      const row = document.getElementById('row-' + m.id);
+      const btn = document.getElementById('btn-' + m.id);
+      if (activeMissionId !== null) {
+        row.classList.add('is-locked');
+        btn.classList.add('is-locked');
+        btn.disabled = true;
+        btn.innerHTML = '<span>En espera</span>';
+      } else {
+        row.classList.remove('is-locked');
+        btn.classList.remove('is-locked');
+        btn.disabled = false;
+        if (entry.failed) {
+          btn.classList.add('is-retry');
+          btn.innerHTML = '<span>Reintentar</span>';
+        } else {
+          btn.classList.remove('is-retry');
+          btn.innerHTML = '<span>' + m.cta + '</span>';
+        }
+      }
+    });
+  }
+
+  function clearTrackerTimers() {
+    if (!activeTracker) return;
+    clearTimeout(activeTracker.noLeaveTimer);
+    clearTimeout(activeTracker.confirmTimer);
+    clearTimeout(activeTracker.confirmTimer2);
+  }
+
+  function handleLeave() {
+    if (!activeTracker || activeTracker.confirming || activeTracker.awayStart !== null) return;
+    activeTracker.hasLeft = true;
+    activeTracker.awayStart = Date.now();
+    clearTimeout(activeTracker.noLeaveTimer);
+
+    const id = activeTracker.mission.id;
+    document.getElementById('fill-' + id).style.width = '35%';
+    document.getElementById('timer-' + id).textContent = '35%';
+    document.getElementById('msg-' + id).textContent = 'Esperando confirmación al volver...';
+  }
+
+  function handleReturn() {
+    if (!activeTracker || activeTracker.confirming || activeTracker.awayStart === null) return;
+    activeTracker.awayMs += Date.now() - activeTracker.awayStart;
+    activeTracker.awayStart = null;
+
+    const mission = activeTracker.mission;
+    if (activeTracker.awayMs < mission.minAwayMs) {
+      failMission(
+        mission,
+        'Bypass detectado: cerraste el enlace demasiado rápido. Completa la acción e inténtalo de nuevo.'
+      );
+      return;
+    }
+
+    activeTracker.confirming = true;
+    const id = mission.id;
+    const fill = document.getElementById('fill-' + id);
+    const msg = document.getElementById('msg-' + id);
+    const timerEl = document.getElementById('timer-' + id);
+
+    fill.style.width = '60%';
+    timerEl.textContent = '60%';
+    msg.textContent = 'Comprobando suscripción/membresía...';
+
+    activeTracker.confirmTimer = setTimeout(() => {
+      if (!activeTracker || activeTracker.mission.id !== id) return;
+      fill.style.width = '88%';
+      timerEl.textContent = '88%';
+      msg.textContent = 'Validando token anti-bypass...';
+
+      activeTracker.confirmTimer2 = setTimeout(() => {
+        if (!activeTracker || activeTracker.mission.id !== id) return;
+        completeMission(mission);
+      }, 1100);
+    }, 1100);
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      handleLeave();
+    } else {
+      handleReturn();
+    }
+  });
+  window.addEventListener('blur', handleLeave);
+  window.addEventListener('focus', handleReturn);
+
+  function startMission(mission) {
+    const entry = state[mission.id];
+    if (activeMissionId !== null || entry.status !== 'pending') return;
+
+    activeMissionId = mission.id;
+    entry.status = 'verifying';
+    entry.failed = false;
+    syncMissionLocks();
+
+    const row = document.getElementById('row-' + mission.id);
+    const btn = document.getElementById('btn-' + mission.id);
+    const sim = document.getElementById('sim-' + mission.id);
+    const fill = document.getElementById('fill-' + mission.id);
+    const msg = document.getElementById('msg-' + mission.id);
+    const timerEl = document.getElementById('timer-' + mission.id);
+
+    row.classList.remove('is-failed');
+    btn.disabled = true;
+    btn.classList.remove('is-retry');
+    btn.classList.add('is-verifying');
+    btn.innerHTML = ICONS.spinner + '<span>Verificando</span>';
+
+    sim.hidden = false;
+    fill.classList.remove('mission-sim-fill--error');
+    fill.style.background = 'var(--amber)';
+    fill.style.width = '15%';
+    msg.classList.remove('mission-sim-msg--error');
+    msg.textContent = 'Abriendo enlace externo...';
+    timerEl.style.color = 'var(--amber)';
+    timerEl.textContent = '15%';
+
+    activeTracker = {
+      mission,
+      hasLeft: false,
+      awayStart: null,
+      awayMs: 0,
+      confirming: false,
+      noLeaveTimer: null,
+      confirmTimer: null,
+      confirmTimer2: null
+    };
+
+    activeTracker.noLeaveTimer = setTimeout(() => {
+      if (activeTracker && activeTracker.mission.id === mission.id && !activeTracker.hasLeft) {
+        failMission(mission, 'No se detectó apertura del enlace. Abre el canal e inténtalo de nuevo.');
+      }
+    }, 3500);
+
+    window.open(mission.url, '_blank', 'noopener,noreferrer');
+  }
+
+  function failMission(mission, reason) {
+    clearTrackerTimers();
+    activeTracker = null;
+    activeMissionId = null;
+
+    const entry = state[mission.id];
+    entry.status = 'pending';
+    entry.failed = true;
+
+    const row = document.getElementById('row-' + mission.id);
+    const btn = document.getElementById('btn-' + mission.id);
+    const sim = document.getElementById('sim-' + mission.id);
+    const fill = document.getElementById('fill-' + mission.id);
+    const msg = document.getElementById('msg-' + mission.id);
+    const timerEl = document.getElementById('timer-' + mission.id);
+
+    row.classList.add('is-failed');
+    btn.classList.remove('is-verifying');
+    btn.classList.add('is-retry');
+    btn.disabled = false;
+    btn.innerHTML = '<span>Reintentar</span>';
+
+    sim.hidden = false;
+    fill.style.width = '100%';
+    fill.style.background = '';
+    fill.classList.add('mission-sim-fill--error');
+    msg.classList.add('mission-sim-msg--error');
+    msg.textContent = reason;
+    timerEl.style.color = '#FCA5A5';
+    timerEl.textContent = 'ERROR';
+
+    syncMissionLocks();
+  }
+
+  function completeMission(mission) {
+    clearTrackerTimers();
+    activeTracker = null;
+    activeMissionId = null;
+
+    const entry = state[mission.id];
+    entry.status = 'done';
+    entry.failed = false;
+
+    const row = document.getElementById('row-' + mission.id);
+    const btn = document.getElementById('btn-' + mission.id);
+    const sim = document.getElementById('sim-' + mission.id);
+    const fill = document.getElementById('fill-' + mission.id);
+    const msg = document.getElementById('msg-' + mission.id);
+    const timerEl = document.getElementById('timer-' + mission.id);
+
+    row.classList.remove('is-locked', 'is-failed');
+    row.classList.add('is-done');
+    btn.classList.remove('is-verifying', 'is-locked', 'is-retry');
+    btn.classList.add('is-done');
+    btn.disabled = true;
+    btn.innerHTML = ICONS.check + '<span>Verificado</span>';
+
+    fill.classList.remove('mission-sim-fill--error');
+    fill.style.width = '100%';
+    fill.style.background = 'var(--emerald)';
+    msg.classList.remove('mission-sim-msg--error');
+    msg.textContent = 'Verificación completada';
+    timerEl.textContent = 'OK';
+    timerEl.style.color = 'var(--emerald)';
+
+    setTimeout(() => {
+      if (sim) sim.hidden = true;
+    }, 850);
+
+    syncMissionLocks();
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const completed = MISSIONS.filter((m) => state[m.id].status === 'done').length;
+    const total = MISSIONS.length;
+    const pct = Math.round((completed / total) * 100);
+
+    missionsCounter.textContent = completed + ' / ' + total;
+    globalProgressFill.style.width = pct + '%';
+
+    if (completed === total) {
+      missionsCounter.classList.add('is-done');
+      globalProgressFill.classList.add('is-done');
+      readyBtn.hidden = false;
+      readyBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  readyBtn.addEventListener('click', openDownModal);
+
+  function openDownModal() {
+    modalRetryMsg.hidden = true;
+    modalRetryMsg.textContent = '';
+    panelDownModal.hidden = false;
+    closeModalBtn.focus();
+  }
+
+  function closeDownModal() {
+    panelDownModal.hidden = true;
+    readyBtn.focus();
+  }
+
+  let communityBag = [];
+  let lastCommunityUrl = null;
+
+  function nextCommunityUrl() {
+    if (communityBag.length === 0) {
+      communityBag = MISSIONS.map((m) => m.url);
+      for (let i = communityBag.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = communityBag[i];
+        communityBag[i] = communityBag[j];
+        communityBag[j] = tmp;
+      }
+      if (communityBag.length > 1 && communityBag[communityBag.length - 1] === lastCommunityUrl) {
+        const swap = communityBag[0];
+        communityBag[0] = communityBag[communityBag.length - 1];
+        communityBag[communityBag.length - 1] = swap;
+      }
+    }
+    const nextUrl = communityBag.pop();
+    lastCommunityUrl = nextUrl;
+    return nextUrl;
+  }
+
+  joinCommunityBtn.addEventListener('click', () => {
+    window.open(nextCommunityUrl(), '_blank', 'noopener,noreferrer');
+  });
+
+  retryBtn.addEventListener('click', () => {
+    retryBtn.disabled = true;
+    retryBtn.textContent = 'Conectando...';
+    modalRetryMsg.hidden = true;
+
+    setTimeout(() => {
+      retryBtn.disabled = false;
+      retryBtn.textContent = 'Reintentar conexión';
+      modalRetryMsg.textContent = 'Servidores aún en mantenimiento. Vuelve a intentarlo más tarde.';
+      modalRetryMsg.hidden = false;
+    }, 1200);
+  });
+
+  closeModalBtn.addEventListener('click', closeDownModal);
+  panelDownModal.addEventListener('click', (e) => {
+    if (e.target === panelDownModal) {
+      closeDownModal();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !panelDownModal.hidden) {
+      closeDownModal();
+    }
+  });
+})();
+</script>
+</body>
+</html>
